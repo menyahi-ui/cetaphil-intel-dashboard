@@ -1,0 +1,782 @@
+{
+  "analysed_on": "2026-12-08",
+  "analyst": "Claude (in a Claude Code session; no API used)",
+  "method": "Scores were set by reading the evidence cards already collected: the website-messaging cards (data/processed/website_messaging.json, ids starting 'web-') and the news cards (data/processed/news_cards.json, 12-character ids). Every score cites the card(s) it rests on, with the exact quote, claim or headline. Search Trends data was not used for scoring: it measures attention, not positioning.",
+  "note": "This map shows how brands position themselves in their public messaging, not how consumers perceive them.",
+  "axes": {
+    "x": {
+      "name": "Clinical ↔ Lifestyle",
+      "low": "Clinical (1)",
+      "high": "Lifestyle (10)"
+    },
+    "y": {
+      "name": "Ingredient-led ↔ Benefit-led",
+      "low": "Ingredient-led (1)",
+      "high": "Benefit-led (10)",
+      "rubric": "Compare only two kinds of claim: what the product IS (named ingredients, strengths, formulation or technology) versus what the skin GETS (hydrated, smoother, clearer, brighter, a stronger barrier). Safety, gentleness and authority language ('gentle', 'for sensitive skin', 'dermatologist recommended', 'clinically tested') is not counted on this axis; it belongs to Clinical ↔ Lifestyle. Specific, visible outcomes count for more than abstract ones. How claims are counted: a sentence mixing both is coded by what it leads with; menus, problem descriptions, company size and ethics badges (e.g. cruelty-free) are left out; product names are measured separately (share naming an ingredient, technology or % strength). 1–2: the ingredient and its percentage are the product's identity (e.g. 'Niacinamide 10%') and benefits come second. 5: balanced. 9–10: leads with specific outcomes (e.g. 'acne-free skin in 3 days'), rarely names ingredients or openly plays them down."
+    }
+  },
+  "cards": [
+    {
+      "id": "pos-cetaphil",
+      "brand": "Cetaphil",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "brand",
+      "content": {
+        "x": {
+          "score": 2,
+          "justification": "The most clinical voice of the five: its copy is built on doctors and sensitive skin, and its latest launch is a medical product for atopic dermatitis, though a celebrity healthy-ageing campaign hints at a small lifestyle stretch.",
+          "evidence": [
+            {
+              "card_id": "web-cetaphil",
+              "quote": "We've partnered with dermatologists to identify 5 signs of sensitivity"
+            },
+            {
+              "card_id": "876eee618a66",
+              "quote": "Cetaphil Restoraderm I.R. Gel Launched by Galderma for Instant Itch Relief in Atopic Dermatitis"
+            },
+            {
+              "card_id": "cc53288ac242",
+              "quote": "Cetaphil features Roshni Chopra and Isabelle Kaif in healthy ageing campaign"
+            }
+          ]
+        },
+        "y": {
+          "score": 6,
+          "justification": "Leans benefit-led, since its outcome claims (hydration, smoother skin, elasticity, a stronger barrier) outnumber its ingredient claims 4 to 2 and products are named by need rather than by active, but those benefits are few and abstract and the site keeps a full ingredients menu, so it only just clears the midpoint.",
+          "evidence": [
+            {
+              "card_id": "web-cetaphil",
+              "quote": "All of Cetaphil's skincare products help to maintain, strengthen and restore the skin barrier"
+            },
+            {
+              "card_id": "web-cetaphil",
+              "quote": "Our products effectively hydrate your skin without causing irritation.",
+              "found_in": "data/raw/websites/cetaphil_home.txt"
+            },
+            {
+              "card_id": "web-cetaphil",
+              "quote": "Use a hydrating cleanser or moisturizer on tight skin to tackle dryness and improve skin elasticity.",
+              "found_in": "data/raw/websites/cetaphil_home.txt"
+            },
+            {
+              "card_id": "web-cetaphil",
+              "quote": "Nourishing, hydrating ingredients like glycerin and shea butter strengthen the skin barrier to better retain moisture.",
+              "found_in": "data/raw/websites/cetaphil_home.txt"
+            }
+          ],
+          "audit": {
+            "date": "2026-12-08",
+            "previous_score": 7,
+            "previous_justification": "Leads with what the products do (gentle, protects the skin barrier, builds resilience) and treats ingredients only as the means to that benefit, with no percentages in its messaging.",
+            "finding": "The score of 7 rested on only two quotes, and one of them is mainly credibility language ('clinically tested'). The old justification also counted 'gentle' as a benefit. Across all 14 claim statements on the two pages, 8 are safety/gentleness/authority, 4 are benefits and 2 are ingredient/technology. Treating the safety language as 'not ingredient-led' inflated the score.",
+            "counts": {
+              "benefit": 4,
+              "ingredient_or_technology": 2,
+              "safety_gentleness_authority": 8
+            },
+            "product_names": {
+              "total": 7,
+              "with_ingredient_or_strength": 0
+            },
+            "benefit_only_view": "Benefits vs ingredients alone is 4 to 2 (67% benefit), which on a straight-line scale would be about 7. It is lowered to 6 because the benefits are abstract (barrier, resilience, elasticity) with no visible or time-bound outcome; the evidence base is small (4 benefit statements); and the site's navigation gives ingredients a whole section (10 listed plus 'Our Ingredients'), with ranges such as 'Gentle Exfoliating SA Line' and 'Restoraderm' named for technology. Reasonable range: 5 to 7.",
+            "statements": [
+              {
+                "quote": "#1 Dermatologist Recommended Brand",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Cetaphil is a gentle skincare brand that has been recommended and trusted by doctors and dermatologists for over 70 years",
+                "category": "safety_gentleness_authority",
+                "page": "home",
+                "note": "ends with a vague benefit: 'improve the resilience of their skin'"
+              },
+              {
+                "quote": "We've partnered with dermatologists to identify 5 signs of sensitivity, and our products are clinically tested to defend against these 5 signs and improve the resilience of your skin.",
+                "category": "safety_gentleness_authority",
+                "page": "home",
+                "note": "this was one of the two original citations for 7; it is mainly credibility with a vague benefit tail"
+              },
+              {
+                "quote": "Get the best care for your sensitive skin across all our product ranges.",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Nourishing, hydrating ingredients like glycerin and shea butter strengthen the skin barrier to better retain moisture.",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "leads with named ingredients as the mechanism"
+              },
+              {
+                "quote": "Our products effectively hydrate your skin without causing irritation.",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "Our products are formulated with gentle, soothing ingredients",
+                "category": "safety_gentleness_authority",
+                "page": "home",
+                "note": "continues 'dermatologist recommended to care for sensitive skin'"
+              },
+              {
+                "quote": "Gentle exfoliation using a gentle cleanser or a moisturizer can smooth rough skin without causing irritation or drying out your skin",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "Use a hydrating cleanser or moisturizer on tight skin to tackle dryness and improve skin elasticity.",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "All of Cetaphil's skincare products help to maintain, strengthen and restore the skin barrier, formulated with skin-essential vitamins and other nourishing ingredients.",
+                "category": "benefit",
+                "page": "home",
+                "note": "the other original citation; benefit-led, with a generic ingredient tail"
+              },
+              {
+                "quote": "For 75 years, Cetaphil has been committed to advancing skin science to provide you with the best sensitive skincare solutions. We specifically formulate our products to care for all types of sensitive skin.",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              },
+              {
+                "quote": "Cetaphil was designed by a pharmacist to help patients more effectively treat their sensitive skin",
+                "category": "safety_gentleness_authority",
+                "page": "about",
+                "note": "same paragraph: 'Quickly recognized for its effective yet gentle delivery'"
+              },
+              {
+                "quote": "we are even more committed to delivering cutting-edge products for sensitive skin, researching carefully and working closely with healthcare professionals",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "we continuously conduct rigorous clinical testing to earn our reputation as the #1 doctor recommended sensitive skincare brand",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-the-derma-co",
+      "brand": "The Derma Co",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "brand",
+      "content": {
+        "x": {
+          "score": 3,
+          "justification": "Claims the dermatologist role outright and uses dermatological language throughout, but discount codes, a makeup range and a celebrity suncare ambassador pull it slightly off the clinical extreme.",
+          "evidence": [
+            {
+              "card_id": "web-the-derma-co",
+              "quote": "India's Go-To Dermatologist - The derma co."
+            },
+            {
+              "card_id": "3fd1edc16626",
+              "quote": "The Derma Co signs Sania Mirza for suncare campaign"
+            }
+          ]
+        },
+        "y": {
+          "score": 3,
+          "justification": "Sells by named active and strength first (niacinamide, salicylic, kojic at stated percentages), with the benefit following the ingredient, and press describes the brand the same way.",
+          "evidence": [
+            {
+              "card_id": "web-the-derma-co",
+              "quote": "10% Niacinamide Face Serum helps fade acne marks and scars and improves skin texture"
+            },
+            {
+              "card_id": "43f529bd5285",
+              "quote": "The Derma Co: Building a Brand on Active Ingredients"
+            }
+          ],
+          "audit": {
+            "date": "2026-12-08",
+            "previous_score": 3,
+            "finding": "Most brand copy is authority language (9 of 16 statements). Its 4 benefit lines are generic regimen advice ('help you look your best'), while all 4 featured product names and the long product catalogue lead with an ingredient and its percentage. Caveat: only 4 products are featured on the homepage, and no About page was available.",
+            "counts": {
+              "benefit": 4,
+              "ingredient_or_technology": 3,
+              "safety_gentleness_authority": 9
+            },
+            "product_names": {
+              "total": 4,
+              "with_ingredient_or_strength": 4
+            },
+            "statements": [
+              {
+                "quote": "India's Go-To Dermatologist",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "made using dermatologically tested procedures",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "These science-backed products suit their skin types as they are designed by dermatologists.",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "can help you enjoy far better results with your skincare regimen",
+                "category": "benefit",
+                "page": "home",
+                "note": "generic"
+              },
+              {
+                "quote": "It may also help drive out acne-related troubles",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "may also help eradicate issues like dullness and pigmentation caused by adverse environmental factors",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "help you look your best",
+                "category": "benefit",
+                "page": "home",
+                "note": "generic"
+              },
+              {
+                "quote": "dermatologist-approved skincare, haircare, and makeup products",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "designed by experts using a safe blend of chemicals",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "Known for our dermatologically designed sunscreen and face serums",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Not all chemicals are meant to harm your skin. Dermatologists recommend adding the beneficial goodness of certain chemicals that offer maximum nourishment.",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "is safe and effective for regular use",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Dermatologist-developed",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Safe and effective for all Indian skin types",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Backed by science",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "Adding the right dosage of everyday essential ingredients helps treat various skin issues such as pigmentation, dark spots, acne marks, wrinkles",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-minimalist",
+      "brand": "Minimalist",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "brand",
+      "content": {
+        "x": {
+          "score": 3,
+          "justification": "Positions itself on lab science and research rather than doctors or patients, with no glow or sensorial claims, and trade press calls its positioning science-led.",
+          "evidence": [
+            {
+              "card_id": "web-minimalist",
+              "quote": "Minimalist is a high-performance skincare brand rooted in scientific research."
+            },
+            {
+              "card_id": "fbea345d8112",
+              "quote": "Minimalist's Science-Led Brand Positioning in Indian Skincare"
+            }
+          ]
+        },
+        "y": {
+          "score": 2,
+          "justification": "The most ingredient-led brand: its core promise is disclosing every ingredient and its concentration, and the strength appears in nearly every product name.",
+          "evidence": [
+            {
+              "card_id": "web-minimalist",
+              "quote": "Full disclosure of ingredients used & their concentration"
+            },
+            {
+              "card_id": "web-minimalist",
+              "quote": "% strength in product name (e.g. 'Niacinamide 10%')"
+            }
+          ],
+          "audit": {
+            "date": "2026-12-08",
+            "previous_score": 2,
+            "finding": "Ingredient and formulation statements outnumber benefit statements 7 to 3, and 16 of 17 homepage products are named by ingredient and strength. Its 3 benefit lines are abstract ('improve skin health', 'exceptional results'). Not a 1, because it does list the concerns it treats.",
+            "counts": {
+              "benefit": 3,
+              "ingredient_or_technology": 7,
+              "safety_gentleness_authority": 3
+            },
+            "product_names": {
+              "total": 17,
+              "with_ingredient_or_strength": 16
+            },
+            "statements": [
+              {
+                "quote": "each element is chosen for its scientific merit",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "Full disclosure of ingredients used & their concentration",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "Formulations developed in our in-house laboratories",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "Ingredients sourced from across the world",
+                "category": "ingredient_or_technology",
+                "page": "home"
+              },
+              {
+                "quote": "a belief that the skincare industry requires a revolution with respect to transparency of ingredients",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "We believe in being honest and clear",
+                "category": "ingredient_or_technology",
+                "page": "about",
+                "note": "continues 'whether it's about our ingredients…'"
+              },
+              {
+                "quote": "We aim to eliminate the guesswork from skincare, empowering individuals with trustworthy products and knowledge to make informed choices.",
+                "category": "ingredient_or_technology",
+                "page": "about",
+                "note": "transparency here means ingredient disclosure"
+              },
+              {
+                "quote": "Minimalist is a high-performance skincare brand rooted in scientific research.",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              },
+              {
+                "quote": "Clinically Proven",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              },
+              {
+                "quote": "Recommended by Dermatologist",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              },
+              {
+                "quote": "Minimalist offers highly efficacious & targeted solutions for a variety of skin, hair, and body concerns",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "Our mission is to improve skin health.",
+                "category": "benefit",
+                "page": "about",
+                "note": "abstract"
+              },
+              {
+                "quote": "We deliver exceptional results through dedication, expertise, and a focus on quality.",
+                "category": "benefit",
+                "page": "about",
+                "note": "abstract"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-dot-key",
+      "brand": "Dot & Key",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "brand",
+      "content": {
+        "x": {
+          "score": 7,
+          "justification": "Frames skincare as fun and self-love with fruit-named products, keeping clinical claims as supporting badges, and its news is about sunscreen category leadership rather than medical credentials.",
+          "evidence": [
+            {
+              "card_id": "web-dot-key",
+              "quote": "It's a joyful journey to self-love & confidence from day one."
+            },
+            {
+              "card_id": "bd4cc6ac0092",
+              "quote": "Dot & Key Certified as India’s #1 Sunscreen Brand by Euromonitor International Ltd."
+            }
+          ]
+        },
+        "y": {
+          "score": 5,
+          "justification": "Balanced: the brand story is mostly about how skin looks and feels (10 benefit vs 5 ingredient statements), but 21 of its 28 homepage products are named after an active, ingredient or technology (Vitamin C + E, Cica + Niacinamide, Hyaluronic + Ceramides), so the catalogue shoppers actually browse is ingredient-led.",
+          "evidence": [
+            {
+              "card_id": "web-dot-key",
+              "quote": "Sports Sunscreen with 180 Mins Water + Sweat Resistance"
+            },
+            {
+              "card_id": "web-dot-key",
+              "quote": "Results You Can See, Feel & Love",
+              "found_in": "data/raw/websites/dot_key_about.txt"
+            },
+            {
+              "card_id": "web-dot-key",
+              "quote": "Barrier Repair Moisturizer (Hyaluronic + Ceramides)",
+              "found_in": "data/raw/websites/dot_key_home.txt"
+            },
+            {
+              "card_id": "web-dot-key",
+              "quote": "10% Vitamin C + E Face Serum with 5% Niacinamide",
+              "found_in": "data/raw/websites/dot_key_home.txt"
+            }
+          ],
+          "audit": {
+            "date": "2026-12-08",
+            "previous_score": 6,
+            "previous_justification": "A mix that leans to benefit: product names carry ingredients (vitamin C, strawberry, ceramides), but the hero promises are functional outcomes like water-resistant sun protection and barrier repair.",
+            "finding": "Lowered from 6 to 5. The brand copy is benefit-led (10 to 5), but the 6 gave too little weight to product naming: 75% of homepage products (21 of 28) carry an active or technology in the name, against 0% for Cetaphil. Copy and catalogue point in opposite directions, so the middle of the scale fits best.",
+            "counts": {
+              "benefit": 10,
+              "ingredient_or_technology": 5,
+              "safety_gentleness_authority": 2
+            },
+            "product_names": {
+              "total": 28,
+              "with_ingredient_or_strength": 21
+            },
+            "statements": [
+              {
+                "quote": "to unlock your best skin yet",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "Uncompromised Efficacy",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "full badge: 'Clean Beauty With Uncompromised Efficacy', a formulation claim"
+              },
+              {
+                "quote": "Clinically Proven Results",
+                "category": "safety_gentleness_authority",
+                "page": "home"
+              },
+              {
+                "quote": "plant bio actives",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "leaving it happy, healthy & glowing every-single-day!",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "HEALTHY SKIN over flawless skin to make you feel your absolute best!",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "It's a joyful journey to self-love & confidence from day one.",
+                "category": "benefit",
+                "page": "about",
+                "note": "emotional benefit"
+              },
+              {
+                "quote": "easy-to-use & effortlessly effective skincare solutions with no extra fuss",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "bringing you the latest in skincare trends with a twist of innovation",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "From our unique jars to drool-worthy textures",
+                "category": "benefit",
+                "page": "about",
+                "note": "sensorial benefit"
+              },
+              {
+                "quote": "Results You Can See, Feel & Love",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "Blending the best of fruits & high-performance actives",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "SPF Lip Balms with High Shine & Glossy Finish",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "Sports Sunscreen with 180 Mins Water + Sweat Resistance",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "Range that Repairs & Strengthens Skin's Barrier",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "First Water-Based & Ultra-light Tinted Sunscreen",
+                "category": "ingredient_or_technology",
+                "page": "about"
+              },
+              {
+                "quote": "derma tested",
+                "category": "safety_gentleness_authority",
+                "page": "about"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-foxtale",
+      "brand": "Foxtale",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "brand",
+      "content": {
+        "x": {
+          "score": 8,
+          "justification": "The most lifestyle-led: its site story is about glow and confidence, and its biggest recent move is a Shah Rukh Khan celebrity campaign built on the line 'Let Your Glow Through'.",
+          "evidence": [
+            {
+              "card_id": "web-foxtale",
+              "quote": "Your glow isn't something we 'create' because it's already there, just hidden."
+            },
+            {
+              "card_id": "9289b09b2c8b",
+              "quote": "Foxtale Names Shah Rukh Khan Brand Ambassador, Launches ‘Let Your Glow Through’"
+            }
+          ]
+        },
+        "y": {
+          "score": 8,
+          "justification": "Nearly every product is sold on a specific, often time-bound outcome (17 of 18 product taglines, e.g. 'Oil & acne-free skin in 3 days'), and the brand openly plays down percentages, though 11 of 19 product names still carry an active or strength, which keeps it below 9.",
+          "evidence": [
+            {
+              "card_id": "web-foxtale",
+              "quote": "Oil & acne-free skin in 3 days"
+            },
+            {
+              "card_id": "web-foxtale",
+              "quote": "Dull to dewy in 60 secs",
+              "found_in": "data/raw/websites/foxtale_home.txt"
+            },
+            {
+              "card_id": "web-foxtale",
+              "quote": "Skincare, for us, isn't about higher percentages. It's about combining the right ingredients in the right way!"
+            },
+            {
+              "card_id": "web-foxtale",
+              "quote": "12% Niacinamide Clarifying Serum",
+              "found_in": "data/raw/websites/foxtale_home.txt"
+            }
+          ],
+          "audit": {
+            "date": "2026-12-08",
+            "previous_score": 8,
+            "finding": "The original reasoning was partly wrong. The 'isn't about higher percentages' line I led with is itself an ingredient-chemistry statement, not a benefit. The real support for 8 is the product taglines: 17 of 18 promise an outcome, often with a time frame. Product names pull the other way (11 of 19 name an active or %). Overall 19 benefit vs 5 ingredient statements, with no safety or authority language at all.",
+            "counts": {
+              "benefit": 19,
+              "ingredient_or_technology": 5,
+              "safety_gentleness_authority": 0
+            },
+            "product_names": {
+              "total": 19,
+              "with_ingredient_or_strength": 11
+            },
+            "statements": [
+              {
+                "quote": "Every Foxtale product is designed to work from the source, through the surface.",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "formulation philosophy"
+              },
+              {
+                "quote": "skincare isn’t about piling things on",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "formulation philosophy"
+              },
+              {
+                "quote": "Your glow isn't something we 'create' because it's already there, just hidden.",
+                "category": "benefit",
+                "page": "home"
+              },
+              {
+                "quote": "Skincare, for us, isn't about higher percentages. It's about combining the right ingredients in the right way!",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "plays down percentages, but is still about ingredients"
+              },
+              {
+                "quote": "Foxtale formula is designed to",
+                "category": "ingredient_or_technology",
+                "page": "about",
+                "note": "continues 'work from the source'"
+              },
+              {
+                "quote": "Let your glow through.",
+                "category": "benefit",
+                "page": "about"
+              },
+              {
+                "quote": "For deeper hydration",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Fades dark patches, reduces bumpy skin & rough texture",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Brightens skin in 8 ways",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "De-tans and brightens in 10 minutes",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Prevents tan & boosts glow",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "India's 1st moisturiser that works like a daily facial",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Reduces tan, corrects pigmentation, & repairs skin barrier",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Gently exfoliates for smoother, acne-free skin",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "48hr sweat & odour control for long-lasting freshness",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Smooth, clear underarms with 48hr odour control",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "4-in-1 body lotion",
+                "category": "ingredient_or_technology",
+                "page": "home",
+                "note": "product tagline; a format claim"
+              },
+              {
+                "quote": "A complete travel pack that cleanses, de-tans, and brightens on the go.",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Golden glow with every use, prevents tan & fades pigmentation",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Dull to dewy in 60 secs",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Clearer & brighter skin in just 7 minutes",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Deletes 7 signs of acne & acne marks",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "8+ hours of oil control + pearlescent glow",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              },
+              {
+                "quote": "Oil & acne-free skin in 3 days",
+                "category": "benefit",
+                "page": "home",
+                "note": "product tagline"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

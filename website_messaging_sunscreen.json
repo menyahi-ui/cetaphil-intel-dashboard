@@ -1,0 +1,513 @@
+{
+  "analysed_on": "2026-12-08",
+  "analyst": "Claude (in a Claude Code session; no API used)",
+  "scope": "sunscreen",
+  "method": "Visible text of each brand's flagship face-sunscreen page (official India site) was downloaded to data/raw/websites/sunscreen/ and read in full. Only brand-written copy counts: customer reviews, review summaries, featured testimonials, menus and cross-sell blocks are excluded (each card lists the copy sections used). Quotes are word-for-word; repeated-word counts are computed on that copy.",
+  "score_scale": "Clinical-vs-lifestyle score: 1 = purely clinical/medical (doctors, conditions, testing); 10 = purely lifestyle (fun, glow, self-expression, sensorial).",
+  "cards": [
+    {
+      "id": "web-sun-cetaphil",
+      "brand": "Cetaphil",
+      "product": "Cetaphil Sun SPF 50+ (light gel)",
+      "source_url": [
+        "https://www.cetaphil.in/sunscreens/cetaphil-spf-50%2B-sunscreen/3499320013192.html"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "sunscreen",
+      "raw_file": "data/raw/websites/sunscreen/cetaphil.txt",
+      "copy_sections": [
+        {
+          "from": "For sensitive skin",
+          "to": "PROPYLENE GLYCOL"
+        }
+      ],
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Gentle on sensitive skin, hypoallergenic",
+            "quote": "Cetaphil Sun is specially formulated to be gentle on sensitive skin and sun sensitive skin."
+          },
+          {
+            "claim": "Very high SPF 50+ protection against UV and infrared rays",
+            "quote": "High SPF 50+ protection against UV & infrared rays"
+          },
+          {
+            "claim": "Sweat and water resistant",
+            "quote": "Sweat & Water resistant"
+          },
+          {
+            "claim": "Hydrates and nourishes (vitamin E and aloe vera), 24-hour hydration",
+            "quote": "nourish and hydrate the skin, preventing the drying effects of the sun with 24 hour hydration"
+          },
+          {
+            "claim": "Fragrance-free and won't clog pores",
+            "quote": "This hypoallergenic formula is fragrance free and won't clog pores."
+          }
+        ],
+        "target_audience": "Adults with sensitive or sun-sensitive skin who want one everyday, year-round sunscreen for face and body. Nothing on the page addresses Indian skin, heat or skin tone.",
+        "tone": [
+          "Reassuring",
+          "Clinical",
+          "Sparse"
+        ],
+        "repeated_terms": [
+          {
+            "term": "protect*",
+            "pattern": "protect\\w*",
+            "count": 9
+          },
+          {
+            "term": "sensitive skin",
+            "pattern": "sensitive skin",
+            "count": 6
+          },
+          {
+            "term": "hydrat*",
+            "pattern": "hydrat\\w*",
+            "count": 5
+          },
+          {
+            "term": "SPF 50",
+            "pattern": "spf ?50",
+            "count": 4
+          },
+          {
+            "term": "infrared",
+            "pattern": "infrared",
+            "count": 3
+          },
+          {
+            "term": "hypoallergenic",
+            "pattern": "hypoallergenic",
+            "count": 2
+          }
+        ],
+        "clinical_lifestyle_score": 2,
+        "score_evidence_quote": "Get instant daily sun protection for your sensitive skin with this hydrating SPF 50+ sun lotion.",
+        "score_rationale": "Every line is about sensitive skin, protection specs or safety (hypoallergenic, no preservatives, won't clog pores). No glow, finish or lifestyle language; the one sensorial line is functional ('without leaving a greasy residue').",
+        "caveats": "A short page (265 words of brand copy) with no SPF test data. It promises 'chemical free sun protection', yet the ingredient list starts with ethylhexyl methoxycinnamate and other chemical (organic) UV filters. The '#1 Doctor Recommended' footnote at the bottom is about the whole Cetaphil brand, not this sunscreen. Non-greasy is claimed only in passing ('without leaving a greasy residue')."
+      }
+    },
+    {
+      "id": "web-sun-the-derma-co",
+      "brand": "The Derma Co",
+      "product": "1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++",
+      "source_url": [
+        "https://thedermaco.com/products/1-hyaluronic-sunscreen-aqua-gel-with-spf-50-pa-80g"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "sunscreen",
+      "raw_file": "data/raw/websites/sunscreen/the_derma_co.txt",
+      "copy_sections": [
+        {
+          "from": "The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++ (PPD 39)",
+          "to": "Lightweight & Quick Absorbing"
+        },
+        {
+          "from": "What makes it Bright & Clear?",
+          "to": "sun's UV rays."
+        },
+        {
+          "from": "In-Vivo SPF Test Results",
+          "to": "Tested on people under controlled conditions to determine SPF/PA"
+        },
+        {
+          "from": "Looking for the perfect sunscreen",
+          "to": "measured pH of 6.58."
+        },
+        {
+          "from": "Consumer Testing Results",
+          "to": "It’s non-greasy and quick to absorb."
+        }
+      ],
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Clinically tested and proven protection: in-vivo SPF 50, PA++++, PPD 39",
+            "quote": "Clinically Tested & Proven Protection"
+          },
+          {
+            "claim": "6 new-age UV filters with up to 12-hour photostability",
+            "quote": "These UV filters help maintain photostability for up to 12 hours"
+          },
+          {
+            "claim": "1% hyaluronic acid for 24-hour hydration",
+            "quote": "Powered by 1% Hyaluronic Acid, it delivers 24-hour deep hydration"
+          },
+          {
+            "claim": "Lightweight, fast-absorbing, non-greasy, no white cast",
+            "quote": "the lightweight, fast-absorbing formula blends easily without clogging pores or leaving behind a greasy residue"
+          },
+          {
+            "claim": "Dermatologist-approved and safe, non-irritant",
+            "quote": "Formulated & approved by Dermatologists, this Sunscreen Gel is absolutely safe to use"
+          }
+        ],
+        "target_audience": "Normal-to-oily skin, everyday users who read the numbers (PPD, ISO standards, trial registration). Urban framing (pollution, blue light).",
+        "tone": [
+          "Technical",
+          "Proof-heavy",
+          "Reassuring"
+        ],
+        "repeated_terms": [
+          {
+            "term": "protect*",
+            "pattern": "protect\\w*",
+            "count": 28
+          },
+          {
+            "term": "tested",
+            "pattern": "\\btested\\b",
+            "count": 19
+          },
+          {
+            "term": "hyaluronic",
+            "pattern": "hyaluronic",
+            "count": 17
+          },
+          {
+            "term": "PA++++",
+            "pattern": "pa\\+\\+\\+\\+",
+            "count": 13
+          },
+          {
+            "term": "in-vivo",
+            "pattern": "in[- ]vivo",
+            "count": 11
+          },
+          {
+            "term": "PPD",
+            "pattern": "\\bppd\\b",
+            "count": 11
+          },
+          {
+            "term": "dermatolog*",
+            "pattern": "dermatolog\\w*",
+            "count": 9
+          }
+        ],
+        "clinical_lifestyle_score": 3,
+        "score_evidence_quote": "Dermatologically-designed and in-vivo tested, it is powered by SPF 50 PA++++ and 6 new-age UV filters",
+        "score_rationale": "Built on test reports, ratings and dermatologist approval; the lifestyle notes ('dewy finish', 'Plump, hydrated and protected skin') are secondary.",
+        "caveats": "Its own consumer test says '70% of people said that they have experienced adequate sun protection', so 30% didn't. The page says 'normal to oily skin' in most places but also 'for every skin type'. The ingredient list includes benzophenone-3 (oxybenzone), which one reviewer flagged. The quick summary also claims 'Water & sweat resistant' and 'no white cast'. Brand-wide lines on the page (e.g. '40 Million users') aren't counted as sunscreen claims."
+      }
+    },
+    {
+      "id": "web-sun-minimalist",
+      "brand": "Minimalist",
+      "product": "Multi-Vitamin SPF 50 Sunscreen PA++++",
+      "source_url": [
+        "https://beminimalist.co/products/multi-vitamin-spf-50"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "sunscreen",
+      "raw_file": "data/raw/websites/sunscreen/minimalist.txt",
+      "copy_sections": [
+        {
+          "from": "Broad Spectrum SPF 50, PA++++",
+          "to": "caused by UV exposure."
+        },
+        {
+          "from": "Fragrance free",
+          "to": "pH: 6.0 - 7.0"
+        },
+        {
+          "from": "What Makes It Potent?",
+          "to": "When to use: AM. Everyday."
+        },
+        {
+          "from": "The most popular UVA filter",
+          "to": "Trisodium Ethylenediamine Disuccinate"
+        },
+        {
+          "from": "Does this sunscreen leave a white cast?",
+          "to": "lactation period."
+        }
+      ],
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Independently lab-tested SPF (in-vivo SPF 56.6)",
+            "quote": "Thoroughly tested by an independent lab and confirmed SPF of 50 was obtained"
+          },
+          {
+            "claim": "Lightweight 'moisturiser-meets-sunscreen' with a non-shiny finish",
+            "quote": "A light weight, moisturiser-meets-sunscreen."
+          },
+          {
+            "claim": "No white cast",
+            "quote": "It does not leave any white cast or unwanted residue behind, after application."
+          },
+          {
+            "claim": "Photostable and acne safe (non-comedogenic)",
+            "quote": "It is a Photostable & Acne safe sunscreen"
+          },
+          {
+            "claim": "Suitable for all skin types, including oily and acne-prone",
+            "quote": "Skin type: Dry/Normal, Sensitive, Oily/Combination, Acne-Prone"
+          }
+        ],
+        "target_audience": "Ingredient-literate, price-aware buyers of any skin type (16+), who want to see filter names, test numbers and sourcing.",
+        "tone": [
+          "Factual",
+          "Transparent",
+          "Understated"
+        ],
+        "repeated_terms": [
+          {
+            "term": "protect*",
+            "pattern": "protect\\w*",
+            "count": 7
+          },
+          {
+            "term": "lab",
+            "pattern": "\\blab\\w*",
+            "count": 5
+          },
+          {
+            "term": "white cast",
+            "pattern": "white ?cast",
+            "count": 4
+          },
+          {
+            "term": "photostab*",
+            "pattern": "photostab\\w*",
+            "count": 3
+          },
+          {
+            "term": "lightweight",
+            "pattern": "light[- ]?weight",
+            "count": 3
+          },
+          {
+            "term": "independent",
+            "pattern": "independent\\w*",
+            "count": 3
+          }
+        ],
+        "clinical_lifestyle_score": 2,
+        "score_evidence_quote": "This sunscreen is formulated with 4 very effective UV-filters, namely, Uvinul T 150, Avobenzone, Octocrylene and Titanium Dioxide",
+        "score_rationale": "Leads with named UV filters, an independent lab result and where the filters are sourced; even warns against use in pregnancy. Almost no lifestyle language.",
+        "caveats": "The page carries Minimalist's own customer reviews, an AI review summary and a featured testimonial; all are excluded here (they are customer voices, not brand claims). It also names vitamins B, E and F as skin-repairing, which is in the product name ('Multi-Vitamin')."
+      }
+    },
+    {
+      "id": "web-sun-dot-key",
+      "brand": "Dot & Key",
+      "product": "Vitamin C + E Sunscreen SPF 50+ PA++++",
+      "source_url": [
+        "https://www.dotandkey.com/products/dot-key-vitamin-c-e-spf-50-pa-face-sunscreen-for-glowing-skin-uv-protection-for-dull-skin"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "sunscreen",
+      "raw_file": "data/raw/websites/sunscreen/dot_key.txt",
+      "copy_sections": [
+        {
+          "from": "BESTSELLERNEW AGE UV FILTERS",
+          "to": "TanningDark SpotsDullness"
+        },
+        {
+          "from": "In-Vivo SPF Test Results",
+          "to": "Fragrance-Free"
+        },
+        {
+          "from": "ClinicallyProven Results",
+          "to": "Tocopheryl Acetate, Phenoxyethanol (and) Ethylhexylglycerin"
+        },
+        {
+          "from": "Please be aware that our ingredient list",
+          "to": "reduced redness and enhanced barrier protection."
+        }
+      ],
+      "content": {
+        "top_claims": [
+          {
+            "claim": "In-vivo tested SPF 50+ PA++++",
+            "quote": "clinically in vivo tested to verify its SPF 50+ PA++++ protection on real human skin"
+          },
+          {
+            "claim": "Boosts glow, brightens and treats dullness and dark spots (vitamin C)",
+            "quote": "Treats dullness & dark spots while controlling free radical damage"
+          },
+          {
+            "claim": "Water-light, quick-absorbing, no white cast",
+            "quote": "said that it is lightweight & quick-absorbing"
+          },
+          {
+            "claim": "Less tanning from the first use",
+            "quote": "saw less tanning from the first use."
+          },
+          {
+            "claim": "Non-comedogenic, good for acne-prone skin",
+            "quote": "our non-comedogenic Vitamin C sunscreen helps acne-prone skin"
+          }
+        ],
+        "target_audience": "Young, glow-seeking buyers with dull or tanned skin, all skin types; daily commuters and makeup wearers ('Great under makeup too').",
+        "tone": [
+          "Upbeat",
+          "Aspirational",
+          "Benefit-heavy"
+        ],
+        "repeated_terms": [
+          {
+            "term": "vitamin C",
+            "pattern": "vitamin c\\b",
+            "count": 53
+          },
+          {
+            "term": "protect*",
+            "pattern": "protect\\w*",
+            "count": 19
+          },
+          {
+            "term": "bright*",
+            "pattern": "bright\\w*",
+            "count": 9
+          },
+          {
+            "term": "in-vivo",
+            "pattern": "in[- ]vivo",
+            "count": 6
+          },
+          {
+            "term": "dark spots",
+            "pattern": "dark spots",
+            "count": 6
+          },
+          {
+            "term": "glow*",
+            "pattern": "glow\\w*",
+            "count": 4
+          },
+          {
+            "term": "dull*",
+            "pattern": "dull\\w*",
+            "count": 4
+          }
+        ],
+        "clinical_lifestyle_score": 6,
+        "score_evidence_quote": "Visibly Glowing & Sun-Protected Skin",
+        "score_rationale": "Glow, brightness and dark spots lead the page, but it backs them with an in-vivo SPF test section and a long, science-styled FAQ, so it is less lifestyle than Dot & Key's homepage (7).",
+        "caveats": "'Vitamin C' appears 53 times, mostly in generic search-style FAQ answers. The tanning (97%) and texture (100%) figures come from a self-assessment study of 36 people. The test section lists the method but no SPF number. The page warns that the ingredient list is 'undergoing a transition'. On-page reviews (which the page says may come from related products) are excluded."
+      }
+    },
+    {
+      "id": "web-sun-foxtale",
+      "brand": "Foxtale",
+      "product": "Glow Sunscreen SPF 50 PA++++",
+      "source_url": [
+        "https://foxtale.in/products/glow-sunscreen"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "sunscreen",
+      "raw_file": "data/raw/websites/sunscreen/foxtale.txt",
+      "copy_sections": [
+        {
+          "from": "Glow sunscreen SPF 50, In-Vivo Tested with PA++++Hydrates",
+          "to": "100% Golden Hour Glow and 0% Tan, all day long."
+        },
+        {
+          "from": "What You’ll LoveExpected Results",
+          "to": "98.1% users agreed their skin looked brighter"
+        },
+        {
+          "from": "Directions of useHow to Use:",
+          "to": "Reapply as and when required."
+        },
+        {
+          "from": "Full Ingredient ListAqua",
+          "to": "Allergen free fragrance"
+        },
+        {
+          "from": "Our SPF 50 Glow Sunscreen IsVegan",
+          "to": "Cruelty FreeSulfate Free"
+        },
+        {
+          "from": "FAQs1. What is Glow Sunscreen?",
+          "to": "Improves sensorial appeal"
+        }
+      ],
+      "content": {
+        "top_claims": [
+          {
+            "claim": "A 'super glowy' Golden Hour Glow finish",
+            "quote": "Super Glowy Finish."
+          },
+          {
+            "claim": "Tested, photostable protection: '0% Tan, all day long'",
+            "quote": "0% Tan, all day long"
+          },
+          {
+            "claim": "Lightweight, non-greasy, non-sticky, no white cast",
+            "quote": "providing maximum sun protection without white cast or any greasy feeling"
+          },
+          {
+            "claim": "Holds up through sweat on high-heat, high-activity days",
+            "quote": "holds up through sweating on high-heat, high-activity days"
+          },
+          {
+            "claim": "Perfect for oily and acne-prone skin: controls shine, won't cause breakouts",
+            "quote": "Yes, it’s perfect for oily and acne-prone skin."
+          }
+        ],
+        "target_audience": "Young Indian men and women of all skin types who want a glowy finish and tan protection; makeup wearers. Framed as an 'everyday winter sunscreen' at the time of reading.",
+        "tone": [
+          "Playful",
+          "Glow-obsessed",
+          "Data-backed"
+        ],
+        "repeated_terms": [
+          {
+            "term": "glow*",
+            "pattern": "glow\\w*",
+            "count": 50
+          },
+          {
+            "term": "protect*",
+            "pattern": "protect\\w*",
+            "count": 50
+          },
+          {
+            "term": "photostab*",
+            "pattern": "photostab\\w*",
+            "count": 20
+          },
+          {
+            "term": "UV filter(s)",
+            "pattern": "uv[- ]filter\\w*",
+            "count": 14
+          },
+          {
+            "term": "in-vivo",
+            "pattern": "in[- ]vivo",
+            "count": 13
+          },
+          {
+            "term": "lightweight",
+            "pattern": "light[- ]?weight",
+            "count": 12
+          },
+          {
+            "term": "white cast",
+            "pattern": "white ?cast",
+            "count": 8
+          },
+          {
+            "term": "greasy (non-/without)",
+            "pattern": "greasy",
+            "count": 8
+          }
+        ],
+        "clinical_lifestyle_score": 7,
+        "score_evidence_quote": "Say your goodbyes 'cause you're never seeing dullness again, not even this winter.",
+        "score_rationale": "The product is literally named 'Glow' and the page opens with glow and 'never seeing dullness again'. A long lab-testing section pulls it back from the brand's lifestyle extreme.",
+        "caveats": "'0% Tan' is absolute, while its own FAQ says SPF 50 'helps minimize tanning'. The sweat claim rests on photostability data ('making it suitable for high-activity, high-sweat days'), which is not a sweat- or water-resistance test. The formula contains 'Allergen free fragrance' and the page never says fragrance-free. Review summaries and customer reviews on the page are excluded."
+      }
+    }
+  ]
+}

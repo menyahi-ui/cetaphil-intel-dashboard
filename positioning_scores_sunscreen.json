@@ -1,0 +1,798 @@
+{
+  "analysed_on": "2026-12-08",
+  "analyst": "Claude (in a Claude Code session; no API used)",
+  "scope": "sunscreen",
+  "note": "This map shows how brands position themselves in their public messaging, not how consumers perceive them.",
+  "method": "Scores were set by reading only the sunscreen-scope website cards (data/processed/website_messaging_sunscreen.json, ids starting 'web-sun-'). There is no sunscreen-specific news, so no news cards are used. Every score cites the card and the exact quote from the product page. The Y score is computed from a full coding of the page's claim statements (listed per brand).",
+  "axes": {
+    "x": {
+      "name": "Clinical ↔ Lifestyle",
+      "low": "Clinical (1)",
+      "high": "Lifestyle (10)"
+    },
+    "y": {
+      "name": "Ingredient-led ↔ Benefit-led",
+      "low": "Ingredient-led (1)",
+      "high": "Benefit-led (10)",
+      "rubric": "Compare only two kinds of claim: what the product IS (named ingredients, strengths, formulation or technology) versus what the skin GETS (hydrated, smoother, clearer, brighter, a stronger barrier). Safety, gentleness and authority language ('gentle', 'for sensitive skin', 'dermatologist recommended', 'clinically tested') is not counted on this axis; it belongs to Clinical ↔ Lifestyle. Specific, visible outcomes count for more than abstract ones. How claims are counted: a sentence mixing both is coded by what it leads with; menus, problem descriptions, company size and ethics badges (e.g. cruelty-free) are left out; product names are measured separately (share naming an ingredient, technology or % strength). 1–2: the ingredient and its percentage are the product's identity (e.g. 'Niacinamide 10%') and benefits come second. 5: balanced. 9–10: leads with specific outcomes (e.g. 'acne-free skin in 3 days'), rarely names ingredients or openly plays them down.",
+      "sunscreen_coding": "For sunscreen pages: SPF/PA ratings, UV filters, photostability and water resistance are coded as technology (what the product is); test results, dermatologist approval, hypoallergenic, non-comedogenic and fragrance-free as safety/authority (not counted); outcomes on the skin, including finish and feel (no white cast, non-greasy, glow, less tanning, brighter), as benefits. Customer-perception percentages from brand studies are coded by what they report. Score = 1 + 9 × benefit share, rounded to the nearest whole number, then lowered by 1 if the product's name is built on an ingredient or strength (e.g. '1% Hyaluronic', 'Vitamin C + E')."
+    }
+  },
+  "cards": [
+    {
+      "id": "pos-sun-cetaphil",
+      "brand": "Cetaphil",
+      "product": "Cetaphil Sun SPF 50+ (light gel)",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "sunscreen",
+      "content": {
+        "x": {
+          "score": 2,
+          "justification": "The most clinical sunscreen page: every line is about sensitive skin, protection specs or safety, and the only sensorial claim is functional (no greasy residue). No glow or lifestyle language at all.",
+          "evidence": [
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "Cetaphil Sun is specially formulated to be gentle on sensitive skin and sun sensitive skin.",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            },
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "This sunscreen spreads easily and evenly onto the skin to provide high UV and infrared protection without leaving a greasy residue.",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            }
+          ]
+        },
+        "y": {
+          "score": 4,
+          "justification": "Ingredient-led: of the page's claim statements, 3 are benefits and 5 are ingredient/technology (38% benefit, which maps to 4.4); its name doesn't name an ingredient, so no adjustment. 5 safety/authority statements are left out, as the rubric requires.",
+          "evidence": [
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "Get instant daily sun protection for your sensitive skin with this hydrating SPF 50+ sun lotion.",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            },
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "Hydrate & nourish with chemical free sun protection",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            },
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "High SPF 50+ protection against UV & infrared rays",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            },
+            {
+              "card_id": "web-sun-cetaphil",
+              "quote": "Sweat & Water resistant",
+              "found_in": "data/raw/websites/sunscreen/cetaphil.txt"
+            }
+          ],
+          "claim_count": {
+            "benefit": 3,
+            "ingredient_or_technology": 5,
+            "safety_gentleness_authority": 5,
+            "benefit_share": 0.375,
+            "mapped": 4.38,
+            "name_names_ingredient": false,
+            "statements": [
+              {
+                "quote": "Get instant daily sun protection for your sensitive skin with this hydrating SPF 50+ sun lotion.",
+                "category": "benefit"
+              },
+              {
+                "quote": "High SPF 50+ protection against UV & infrared rays",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Sweat & Water resistant",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Hydrate & nourish with chemical free sun protection",
+                "category": "benefit"
+              },
+              {
+                "quote": "Cetaphil Sun SPF 50+ is a sun protection gel with very high (SPF 50+) protection.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "The product is water-resistant, suitable for sensitive skin and provides UV and infrared protection.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "The product does not contain any preservatives.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Hypoallergenic",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Won't Clog Pores",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "This sunscreen spreads easily and evenly onto the skin to provide high UV and infrared protection without leaving a greasy residue.",
+                "category": "benefit"
+              },
+              {
+                "quote": "A combination of soothing vitamin E and aloe vera nourish and hydrate the skin",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Cetaphil Sun is specially formulated to be gentle on sensitive skin and sun sensitive skin.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "This hypoallergenic formula is fragrance free and won't clog pores.",
+                "category": "safety_gentleness_authority"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-sun-the-derma-co",
+      "brand": "The Derma Co",
+      "product": "1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "sunscreen",
+      "content": {
+        "x": {
+          "score": 3,
+          "justification": "Proof-led: test reports, a named doctor and dermatologist approval carry the page, with a dewy finish and 'plump' skin as secondary lifestyle notes.",
+          "evidence": [
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "Tested by Dr. Bhagirath Patel: non-irritating & skin-safe.",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            },
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "The lightweight texture of the sunscreen absorbs quickly into the skin and leaves you with a dewy finish, without any greasy after-feel.",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            }
+          ]
+        },
+        "y": {
+          "score": 3,
+          "justification": "Ingredient-led: of the page's claim statements, 5 are benefits and 13 are ingredient/technology (28% benefit, which maps to 3.5); its name is built on an ingredient or strength, so it is lowered by 1. 6 safety/authority statements are left out, as the rubric requires.",
+          "evidence": [
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "the lightweight, fast-absorbing formula blends easily without clogging pores or leaving behind a greasy residue",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            },
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "Plump, hydrated and protected skin, all day long!",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            },
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "protects normal to oily skin with new-age UV filters and up to 12-hour photostability",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            },
+            {
+              "card_id": "web-sun-the-derma-co",
+              "quote": "Hyaluronic acid hydrates with no white cast.",
+              "found_in": "data/raw/websites/sunscreen/the_derma_co.txt"
+            }
+          ],
+          "claim_count": {
+            "benefit": 5,
+            "ingredient_or_technology": 13,
+            "safety_gentleness_authority": 6,
+            "benefit_share": 0.278,
+            "mapped": 3.5,
+            "name_names_ingredient": true,
+            "statements": [
+              {
+                "quote": "protects normal to oily skin with new-age UV filters and up to 12-hour photostability",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Hyaluronic acid hydrates with no white cast.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "In-vivo tested.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Water & sweat resistant.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "It is a naturally occurring substance that has antioxidant and skin-replenishing properties.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Vitamin E is a fat-soluble, essential nutrient that is enriched with anti-inflammatory properties",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Titanium Dioxide acts as a UV filtering ingredient.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Meet 1% Hyaluronic Sunscreen Aqua Gel, an everyday sunscreen that combines advanced sun protection with lightweight hydration.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Dermatologically-designed and in-vivo tested, it is powered by SPF 50 PA++++ and 6 new-age UV filters",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "These UV filters help maintain photostability for up to 12 hours",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "with a PPD of 39, it offers high UVA protection against the rays responsible for tanning and pigmentation",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Its advanced 5-star APF rating helps protect against pollution-induced damage",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "the lightweight, fast-absorbing formula blends easily without clogging pores or leaving behind a greasy residue",
+                "category": "benefit"
+              },
+              {
+                "quote": "Powered by 1% Hyaluronic Acid, it delivers 24-hour deep hydration",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Plump, hydrated and protected skin, all day long!",
+                "category": "benefit"
+              },
+              {
+                "quote": "Clinically Tested & Proven Protection",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "The lightweight texture of the sunscreen absorbs quickly into the skin and leaves you with a dewy finish, without any greasy after-feel.",
+                "category": "benefit"
+              },
+              {
+                "quote": "The effective combination of Hyaluronic Acid & Vitamin E helps fight sun damage",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "found Dermatologically Safe for use and Non-Irritant",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "70% of people said that they have experienced adequate sun protection",
+                "category": "benefit"
+              },
+              {
+                "quote": "Infused with 1% Hyaluronic Acid, this sunscreen keeps your skin deeply hydrated for up to 24 hours",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Formulated & approved by Dermatologists, this Sunscreen Gel is absolutely safe to use",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Tested by Dr. Bhagirath Patel: non-irritating & skin-safe.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "It’s non-greasy and quick to absorb.",
+                "category": "benefit"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-sun-minimalist",
+      "brand": "Minimalist",
+      "product": "Multi-Vitamin SPF 50 Sunscreen PA++++",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "sunscreen",
+      "content": {
+        "x": {
+          "score": 2,
+          "justification": "Lab-and-label voice: an in-vivo test reference, named filters and their sourcing, even a pregnancy caution. The only lifestyle touch is a featured customer quote, which isn't counted.",
+          "evidence": [
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "Test type: IN-VIVO Evaluation of sun protection by International Standards - ISO 24444:2019",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            },
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "we recommend avoiding sunscreens formulated with this filter during pregnancy or the lactation period",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            }
+          ]
+        },
+        "y": {
+          "score": 3,
+          "justification": "Ingredient-led: of the page's claim statements, 4 are benefits and 9 are ingredient/technology (31% benefit, which maps to 3.8); its name is built on an ingredient or strength, so it is lowered by 1. 5 safety/authority statements are left out, as the rubric requires.",
+          "evidence": [
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "A light weight, moisturiser-meets-sunscreen.",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            },
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "White cast free",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            },
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "This broad spectrum SPF 50 with PA++++ rating, has a very light texture that spreads easily & disappears leaving behind a natural, moisturised, non-shiny look.",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            },
+            {
+              "card_id": "web-sun-minimalist",
+              "quote": "Loaded with Vitamins B, E & F that help repair skin and minimise damage caused by UV exposure.",
+              "found_in": "data/raw/websites/sunscreen/minimalist.txt"
+            }
+          ],
+          "claim_count": {
+            "benefit": 4,
+            "ingredient_or_technology": 9,
+            "safety_gentleness_authority": 5,
+            "benefit_share": 0.308,
+            "mapped": 3.77,
+            "name_names_ingredient": true,
+            "statements": [
+              {
+                "quote": "A light weight, moisturiser-meets-sunscreen.",
+                "category": "benefit"
+              },
+              {
+                "quote": "This broad spectrum SPF 50 with PA++++ rating, has a very light texture that spreads easily & disappears leaving behind a natural, moisturised, non-shiny look.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Loaded with Vitamins B, E & F that help repair skin and minimise damage caused by UV exposure.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Fragrance free",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Non-comedogenic",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "White cast free",
+                "category": "benefit"
+              },
+              {
+                "quote": "This sunscreen is formulated with 4 very effective UV-filters, namely, Uvinul T 150, Avobenzone, Octocrylene and Titanium Dioxide",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Boosted with Vitamin B3, B5, E and F that not only repairs skin after sun exposure",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Thoroughly tested by an independent lab and confirmed SPF of 50 was obtained",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "It is a Photostable & Acne safe sunscreen that does not leave any white cast on application.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "it spreads easily like a lightweight moisturiser and does not leave behind unwated residue or heavy feeling",
+                "category": "benefit"
+              },
+              {
+                "quote": "The primary filters are sourced from BASF, Germany and Royal DSM, Netherlands",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "SPF value obtained: 56.6",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "The product has been evaluated for safety through patch testing under the supervision of a Dermatologist.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "The most popular UVA filter across the world and provides proper UVA protection",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Octocrylene is a very photostable filter and it further stabilizes Avobenzone",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "A highly effective UVB filter with exceptionally high absorptivity",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "No. It does not leave any white cast or unwanted residue behind, after application.",
+                "category": "benefit"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-sun-dot-key",
+      "brand": "Dot & Key",
+      "product": "Vitamin C + E Sunscreen SPF 50+ PA++++",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "sunscreen",
+      "content": {
+        "x": {
+          "score": 6,
+          "justification": "Leads with glow and brightness and positions the sunscreen as a makeup base, but an in-vivo test section and science-styled FAQ keep it just right of centre.",
+          "evidence": [
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "Visibly Glowing & Sun-Protected Skin",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            },
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "Great under makeup too.",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            },
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "IN-VIVO SPF Testing as per International Standards",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            }
+          ]
+        },
+        "y": {
+          "score": 6,
+          "justification": "Benefit-led: of the page's claim statements, 13 are benefits and 7 are ingredient/technology (65% benefit, which maps to 6.8); its name is built on an ingredient or strength, so it is lowered by 1. 6 safety/authority statements are left out, as the rubric requires.",
+          "evidence": [
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "Boosts Glow",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            },
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "High UV Protection",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            },
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "New Age UV Filters",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            },
+            {
+              "card_id": "web-sun-dot-key",
+              "quote": "Provides long-lasting UV protection with sun filters like Uvinul A+, Uvinul T-150, Tinosorb S and Tinosorb M.",
+              "found_in": "data/raw/websites/sunscreen/dot_key.txt"
+            }
+          ],
+          "claim_count": {
+            "benefit": 13,
+            "ingredient_or_technology": 7,
+            "safety_gentleness_authority": 6,
+            "benefit_share": 0.65,
+            "mapped": 6.85,
+            "name_names_ingredient": true,
+            "statements": [
+              {
+                "quote": "Boosts Glow",
+                "category": "benefit"
+              },
+              {
+                "quote": "High UV Protection",
+                "category": "benefit"
+              },
+              {
+                "quote": "Even-Toned Skin",
+                "category": "benefit"
+              },
+              {
+                "quote": "Light Hydration",
+                "category": "benefit"
+              },
+              {
+                "quote": "This sunscreen is tested in an independent third-party laboratory to confirm the level of",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Water-Light",
+                "category": "benefit"
+              },
+              {
+                "quote": "New Age UV Filters",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Reduces Dark Spots",
+                "category": "benefit"
+              },
+              {
+                "quote": "Quick-Absorbing",
+                "category": "benefit"
+              },
+              {
+                "quote": "No White Cast",
+                "category": "benefit"
+              },
+              {
+                "quote": "Non-Comedogenic",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Fragrance-Free",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "said that it is lightweight & quick-absorbing",
+                "category": "benefit"
+              },
+              {
+                "quote": "saw less tanning from the first use.",
+                "category": "benefit"
+              },
+              {
+                "quote": "Visibly Glowing & Sun-Protected Skin",
+                "category": "benefit"
+              },
+              {
+                "quote": "Provides long-lasting UV protection with sun filters like Uvinul A+, Uvinul T-150, Tinosorb S and Tinosorb M.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Antioxidant-rich, it boosts collagen for firm, re-energised skin",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Treats dullness & dark spots while controlling free radical damage",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Soothes inflammation & irritation with lightweight hydration.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "clinically in vivo tested to verify its SPF 50+ PA++++ protection on real human skin",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "It works by blocking UV rays while neutralizing free radicals from sun exposure and pollution, boosting collagen, and brightening skin.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Expect brighter skin and reduced dullness in 2-4 weeks with consistent use of Vitamin C sunscreen.",
+                "category": "benefit"
+              },
+              {
+                "quote": "our non-comedogenic Vitamin C sunscreen helps acne-prone skin by reducing inflammation and post-acne marks without clogging pores",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Vitamin C in sunscreen inhibits melanin production, fading dark spots and evening tone while providing UV protection",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Vitamin C sunscreen absorbs quickly, creating a smooth base for makeup",
+                "category": "benefit"
+              },
+              {
+                "quote": "Our Vitamin C sunscreen is suitable for sensitive skin with gentle, stable derivatives and mineral filters to minimize irritation.",
+                "category": "safety_gentleness_authority"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pos-sun-foxtale",
+      "brand": "Foxtale",
+      "product": "Glow Sunscreen SPF 50 PA++++",
+      "date": "2026-12-08",
+      "data_type": "AI-estimated",
+      "scope": "sunscreen",
+      "content": {
+        "x": {
+          "score": 7,
+          "justification": "The product is named 'Glow' and the page opens with playful glow-and-dullness copy; a long lab-testing section stops it reaching the brand's lifestyle extreme.",
+          "evidence": [
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "Say your goodbyes 'cause you're never seeing dullness again, not even this winter.",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            },
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "every claim here is backed by in vivo and in-vitro lab testing",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            }
+          ]
+        },
+        "y": {
+          "score": 7,
+          "justification": "Benefit-led: of the page's claim statements, 20 are benefits and 9 are ingredient/technology (69% benefit, which maps to 7.2); its name doesn't name an ingredient, so no adjustment. 5 safety/authority statements are left out, as the rubric requires.",
+          "evidence": [
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "Hydrates & Brightens Dull Skin",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            },
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "Non-Greasy, Lightweight",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            },
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "100% New-Gen UV Filters",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            },
+            {
+              "card_id": "web-sun-foxtale",
+              "quote": "These filters provide complementary UVA and UVB absorption and are selected for their photostability characteristics.",
+              "found_in": "data/raw/websites/sunscreen/foxtale.txt"
+            }
+          ],
+          "claim_count": {
+            "benefit": 20,
+            "ingredient_or_technology": 9,
+            "safety_gentleness_authority": 5,
+            "benefit_share": 0.69,
+            "mapped": 7.21,
+            "name_names_ingredient": false,
+            "statements": [
+              {
+                "quote": "Hydrates & Brightens Dull Skin",
+                "category": "benefit"
+              },
+              {
+                "quote": "Non-Greasy, Lightweight",
+                "category": "benefit"
+              },
+              {
+                "quote": "100% New-Gen UV Filters",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Glow Boosting",
+                "category": "benefit"
+              },
+              {
+                "quote": "Tan Prevention",
+                "category": "benefit"
+              },
+              {
+                "quote": "Zero Whitecast",
+                "category": "benefit"
+              },
+              {
+                "quote": "Say your goodbyes 'cause you're never seeing dullness again, not even this winter.",
+                "category": "benefit"
+              },
+              {
+                "quote": "our glow-boosting sunscreen wears like a second skin, keeping dullness away while it protects you all season long",
+                "category": "benefit"
+              },
+              {
+                "quote": "It blends into the skin within seconds, providing maximum sun protection without white cast or any greasy feeling.",
+                "category": "benefit"
+              },
+              {
+                "quote": "Super Glowy Finish.",
+                "category": "benefit"
+              },
+              {
+                "quote": "Deep Hydration.",
+                "category": "benefit"
+              },
+              {
+                "quote": "100% Golden Hour Glow and 0% Tan, all day long.",
+                "category": "benefit"
+              },
+              {
+                "quote": "Your skin exudes a soft sunkissed glow",
+                "category": "benefit"
+              },
+              {
+                "quote": "users loved how glowy it made their skin",
+                "category": "benefit"
+              },
+              {
+                "quote": "users agreed their skin looked brighter",
+                "category": "benefit"
+              },
+              {
+                "quote": "Dermatologically Tested",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "Glow Sunscreen spf 50 is a glowing skin sunscreen that protects while adding a natural radiance.",
+                "category": "benefit"
+              },
+              {
+                "quote": "No, this SPF 50 sunscreen is lightweight and non-comedogenic, so it won’t clog pores or trigger breakouts.",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "The formula absorbs quickly, controls shine, and won’t cause buildup or irritation.",
+                "category": "benefit"
+              },
+              {
+                "quote": "Unlike regular sunscreen, this vitamin C sunscreen brightens your skin while protecting it.",
+                "category": "benefit"
+              },
+              {
+                "quote": "the vitamin C sunscreen supports brightening and helps fade dark spots over time",
+                "category": "benefit"
+              },
+              {
+                "quote": "In-Vivo testing confirms SPF 50+ protection (as per ISO 24444:2019)",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "is an in vivo-tested, broad-spectrum sunscreen built around a 100% new-generation UV filter system",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "every claim here is backed by in vivo and in-vitro lab testing",
+                "category": "safety_gentleness_authority"
+              },
+              {
+                "quote": "These filters provide complementary UVA and UVB absorption and are selected for their photostability characteristics.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "retain ~84% of its SPF and ~85% of its UVAPF even after 6 hours of continuous sun exposure",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "This is also what makes it dependable tan protection on long outdoor days",
+                "category": "benefit"
+              },
+              {
+                "quote": "Golden Hour Glow Sunscreen contains Ethyl Ascorbic Acid, Niacinamide and Tocopherol (Vitamin E) to provide antioxidant and skin-supporting benefits",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Niacinamide is a form of Vitamin B3 that supports the skin barrier and helps maintain skin resilience.",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Ethyl Ascorbic Acid is a stable Vitamin C derivative that provides antioxidant support",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Tocopherol, or Vitamin E, is an antioxidant that helps support the formula's antioxidant system",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "Modern, photostable filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine); certified photostable by CCFT",
+                "category": "ingredient_or_technology"
+              },
+              {
+                "quote": "so it layers cleanly under makeup and holds up through sweating on high-heat, high-activity days",
+                "category": "benefit"
+              },
+              {
+                "quote": "Photostability retained through 6 hours of continuous UV exposure, making it suitable for high-activity, high-sweat days",
+                "category": "ingredient_or_technology"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

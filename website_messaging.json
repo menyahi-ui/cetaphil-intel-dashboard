@@ -1,0 +1,392 @@
+{
+  "analysed_on": "2026-12-08",
+  "analyst": "Claude (in a Claude Code session; no API used)",
+  "method": "Visible text of each brand's official India homepage and About page was downloaded (raw text in data/raw/websites/) and read in full. Claims and quotes are taken word-for-word from that text. Repeated-word counts are computed from the same text and include menus and product names.",
+  "score_scale": "Clinical-vs-lifestyle score: 1 = purely clinical/medical (doctors, conditions, testing); 10 = purely lifestyle (fun, glow, self-expression, sensorial).",
+  "cards": [
+    {
+      "id": "web-cetaphil",
+      "brand": "Cetaphil",
+      "source_url": [
+        "https://www.cetaphil.in/",
+        "https://www.cetaphil.in/why-cetaphil/our-story.html"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "brand",
+      "content": {
+        "top_claims": [
+          {
+            "claim": "#1 dermatologist-recommended brand (footnote cites an IQVIA survey of 240 dermatologists across India, Jan–Feb 2026)",
+            "quote": "#1 Dermatologist Recommended Brand"
+          },
+          {
+            "claim": "Trusted by doctors and dermatologists for 70+ years",
+            "quote": "recommended and trusted by doctors and dermatologists for over 70 years"
+          },
+          {
+            "claim": "Clinically tested against five signs of sensitive skin",
+            "quote": "our products are clinically tested to defend against these 5 signs and improve the resilience of your skin"
+          },
+          {
+            "claim": "Every product maintains and restores the skin barrier",
+            "quote": "All of Cetaphil's skincare products help to maintain, strengthen and restore the skin barrier"
+          },
+          {
+            "claim": "Pharmacist-created heritage brand (1947), sold in 70+ countries",
+            "quote": "Cetaphil was designed by a pharmacist to help patients more effectively treat their sensitive skin"
+          }
+        ],
+        "target_audience": "People of any age and skin type who see themselves as having sensitive skin, plus parents (baby range). The copy is largely global (\"Texan roots\", \"#1 doctor recommended ... in the US\") rather than written for Indian concerns; the only India-specific line is the dermatologist-survey footnote.",
+        "tone": [
+          "Reassuring",
+          "Clinical",
+          "Heritage-led"
+        ],
+        "repeated_terms": [
+          {
+            "term": "sensitive",
+            "pattern": "sensitiv",
+            "count": 29
+          },
+          {
+            "term": "gentle",
+            "pattern": "gentle",
+            "count": 12
+          },
+          {
+            "term": "dermatologist",
+            "pattern": "dermatolog",
+            "count": 8
+          },
+          {
+            "term": "skin barrier",
+            "pattern": "skin barrier",
+            "count": 7
+          },
+          {
+            "term": "doctor",
+            "pattern": "doctor",
+            "count": 4
+          },
+          {
+            "term": "resilience",
+            "pattern": "resilien",
+            "count": 2
+          }
+        ],
+        "clinical_lifestyle_score": 2,
+        "score_evidence_quote": "We've partnered with dermatologists to identify 5 signs of sensitivity",
+        "score_rationale": "Almost every message is framed around doctors, a skin condition (sensitivity) and clinical testing. No prices, offers, or lifestyle imagery in the text.",
+        "caveats": "The homepage says 'over 70 years' and the Our Story page says '75 years'."
+      }
+    },
+    {
+      "id": "web-the-derma-co",
+      "brand": "The Derma Co",
+      "source_url": [
+        "https://thedermaco.com/"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "brand",
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Positions itself as a dermatologist, not just dermatologist-backed",
+            "quote": "India's Go-To Dermatologist - The derma co."
+          },
+          {
+            "claim": "Products designed by dermatologists and safe for daily use",
+            "quote": "Our skincare products are designed by dermatologists and are safe for daily use."
+          },
+          {
+            "claim": "Made for Indian skin",
+            "quote": "Safe and effective for all Indian skin types"
+          },
+          {
+            "claim": "Clinically tested sunscreen with a registered Indian trial number",
+            "quote": "In-Vivo Tested (ISO 24444:2019 Certified, CTRI/2025/02/080287)"
+          },
+          {
+            "claim": "Named active ingredients at stated strengths deliver specific results",
+            "quote": "10% Niacinamide Face Serum helps fade acne marks and scars and improves skin texture"
+          }
+        ],
+        "target_audience": "Indian online and app shoppers with specific concerns (acne, acne marks, pigmentation, dark spots, open pores) who choose products by active ingredient, and who respond to offers. Copy explicitly references India's hot, humid climate.",
+        "tone": [
+          "Assertive",
+          "Technical",
+          "Promotional"
+        ],
+        "repeated_terms": [
+          {
+            "term": "acne",
+            "pattern": "acne",
+            "count": 30
+          },
+          {
+            "term": "salicylic acid",
+            "pattern": "salicylic",
+            "count": 25
+          },
+          {
+            "term": "pigmentation",
+            "pattern": "pigmentation",
+            "count": 19
+          },
+          {
+            "term": "dark spots",
+            "pattern": "dark spots",
+            "count": 18
+          },
+          {
+            "term": "dermatologically designed",
+            "pattern": "dermatologically designed",
+            "count": 14
+          },
+          {
+            "term": "science-backed",
+            "pattern": "science-backed",
+            "count": 10
+          }
+        ],
+        "clinical_lifestyle_score": 3,
+        "score_evidence_quote": "These science-backed products suit their skin types as they are designed by dermatologists.",
+        "score_rationale": "Language is heavily dermatological and ingredient-led, but sits next to discount codes, a makeup range and 'help you look your best', which pulls it slightly toward lifestyle.",
+        "caveats": "No About page could be found (no link on the homepage; usual addresses return 'not found'), so this is based on the homepage only. Paste About text to complete it."
+      }
+    },
+    {
+      "id": "web-minimalist",
+      "brand": "Minimalist",
+      "source_url": [
+        "https://beminimalist.co/",
+        "https://beminimalist.co/pages/about"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "brand",
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Full ingredient transparency, including concentrations",
+            "quote": "Full disclosure of ingredients used & their concentration"
+          },
+          {
+            "claim": "Clinically proven and dermatologist recommended",
+            "quote": "Recommended by Dermatologist"
+          },
+          {
+            "claim": "Formulated in its own labs",
+            "quote": "Formulations developed in our in-house laboratories"
+          },
+          {
+            "claim": "Affordable, accessible skincare",
+            "quote": "Skincare, accessible to all"
+          },
+          {
+            "claim": "Large and global customer base",
+            "quote": "300 million+ customers across 5 continents and 17 countries"
+          }
+        ],
+        "target_audience": "Ingredient-literate, value-conscious consumers who research actives and percentages before buying; broad concern coverage (acne, pigmentation, ageing, hair fall), now extending to baby care.",
+        "tone": [
+          "Rational",
+          "Transparent",
+          "Understated"
+        ],
+        "repeated_terms": [
+          {
+            "term": "% strength in product name (e.g. 'Niacinamide 10%')",
+            "pattern": "\\d+(?:\\.\\d+)?%",
+            "count": 24
+          },
+          {
+            "term": "science",
+            "pattern": "scien",
+            "count": 9
+          },
+          {
+            "term": "transparency",
+            "pattern": "transparen",
+            "count": 6
+          },
+          {
+            "term": "efficacy / effective",
+            "pattern": "efficac|effective",
+            "count": 5
+          },
+          {
+            "term": "simple / simplicity",
+            "pattern": "simpl",
+            "count": 5
+          },
+          {
+            "term": "honest",
+            "pattern": "honest",
+            "count": 3
+          }
+        ],
+        "clinical_lifestyle_score": 3,
+        "score_evidence_quote": "Minimalist is a high-performance skincare brand rooted in scientific research.",
+        "score_rationale": "Science, lab and transparency language throughout, with no glow or sensorial claims. Less condition/doctor-focused than Cetaphil: the science is about ingredients, not patients.",
+        "caveats": "Most of the About page is about company culture and careers rather than brand claims."
+      }
+    },
+    {
+      "id": "web-dot-key",
+      "brand": "Dot & Key",
+      "source_url": [
+        "https://www.dotandkey.com/",
+        "https://www.dotandkey.com/pages/about-us"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "brand",
+      "content": {
+        "top_claims": [
+          {
+            "claim": "Clinically proven results",
+            "quote": "Clinically Proven Results"
+          },
+          {
+            "claim": "Clean beauty that still works",
+            "quote": "Uncompromised Efficacy"
+          },
+          {
+            "claim": "In-house R&D with experienced scientists",
+            "quote": "our skincare scientists bring 50+ years of extensive experience"
+          },
+          {
+            "claim": "'1st in India' sunscreen and lip-care innovations",
+            "quote": "Sports Sunscreen with 180 Mins Water + Sweat Resistance"
+          },
+          {
+            "claim": "Cruelty-free, with plant bio-actives",
+            "quote": "PETA Certified"
+          }
+        ],
+        "target_audience": "Young, trend-aware consumers (Gen Z and millennial women especially) shopping sunscreen, moisturiser and SPF lip care; values fun textures, fruit-led products and inclusive shade ranges (15 tinted-sunscreen shades).",
+        "tone": [
+          "Playful",
+          "Upbeat",
+          "Aspirational"
+        ],
+        "repeated_terms": [
+          {
+            "term": "SPF / sunscreen",
+            "pattern": "spf|sunscreen",
+            "count": 65
+          },
+          {
+            "term": "strawberry",
+            "pattern": "strawberr",
+            "count": 26
+          },
+          {
+            "term": "vitamin C",
+            "pattern": "vitamin c",
+            "count": 23
+          },
+          {
+            "term": "barrier",
+            "pattern": "barrier",
+            "count": 18
+          },
+          {
+            "term": "watermelon",
+            "pattern": "watermelon",
+            "count": 16
+          },
+          {
+            "term": "in-vivo tested",
+            "pattern": "in-vivo",
+            "count": 7
+          }
+        ],
+        "clinical_lifestyle_score": 7,
+        "score_evidence_quote": "It's a joyful journey to self-love & confidence from day one.",
+        "score_rationale": "Leads with fun, self-love, 'drool-worthy textures' and fruit names; clinical claims (in-vivo SPF, 'clinically proven') appear as supporting badges rather than the main story.",
+        "caveats": "Uses the softer phrase 'derma tested' rather than dermatologist-recommended."
+      }
+    },
+    {
+      "id": "web-foxtale",
+      "brand": "Foxtale",
+      "source_url": [
+        "https://foxtale.in/",
+        "https://foxtale.in/pages/about-us"
+      ],
+      "date": "2026-12-08",
+      "data_type": "AI-extracted",
+      "scope": "brand",
+      "content": {
+        "top_claims": [
+          {
+            "claim": "India-first product innovation",
+            "quote": "India's 1st moisturiser that works like a daily facial"
+          },
+          {
+            "claim": "'Source through surface' formulation philosophy",
+            "quote": "Every Foxtale product is designed to work from the source, through the surface."
+          },
+          {
+            "claim": "Fast, visible results",
+            "quote": "Oil & acne-free skin in 3 days"
+          },
+          {
+            "claim": "Targets acne and acne marks",
+            "quote": "Deletes 7 signs of acne & acne marks"
+          },
+          {
+            "claim": "Smarter combinations, not higher percentages (an implicit dig at percentage-led rivals)",
+            "quote": "Skincare, for us, isn't about higher percentages. It's about combining the right ingredients in the right way!"
+          }
+        ],
+        "target_audience": "Young urban Indian consumers chasing glow, de-tan and clear skin; app- and offer-driven (FoxCoins, GLOW20 codes); expanding into body care and men's deodorant.",
+        "tone": [
+          "Warm",
+          "Punchy",
+          "Glow-obsessed"
+        ],
+        "repeated_terms": [
+          {
+            "term": "glow",
+            "pattern": "glow",
+            "count": 39
+          },
+          {
+            "term": "acne",
+            "pattern": "acne",
+            "count": 22
+          },
+          {
+            "term": "bright / brightening",
+            "pattern": "bright",
+            "count": 13
+          },
+          {
+            "term": "tan / de-tan",
+            "pattern": "\\btan\\b|de-tan",
+            "count": 9
+          },
+          {
+            "term": "speed claims ('in 3 days', 'in 10 minutes')",
+            "pattern": "in (?:just )?\\d+ (?:days|minutes|secs)",
+            "count": 5
+          },
+          {
+            "term": "source",
+            "pattern": "\\bsource\\b",
+            "count": 3
+          }
+        ],
+        "clinical_lifestyle_score": 7,
+        "score_evidence_quote": "Your glow isn't something we 'create' because it's already there, just hidden.",
+        "score_rationale": "The story is glow and confidence, with speed-of-result promises; ingredient chemistry is present but framed as a philosophy, and there is no doctor or dermatologist claim.",
+        "caveats": "The About page is mostly animated headline text with little substance, so most evidence comes from the homepage."
+      }
+    }
+  ]
+}

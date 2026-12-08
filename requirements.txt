@@ -1,0 +1,4 @@
+# Only what the dashboard needs right now. Add more later as features are built.
+# Version pinned so a reinstall gives you exactly the same setup.
+streamlit==1.68.0
+pytrends==4.9.2   # Google Trends (unofficial; Google sometimes rate-limits it)

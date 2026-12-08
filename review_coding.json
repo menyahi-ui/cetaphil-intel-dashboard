@@ -1,0 +1,3398 @@
+{
+ "coded_by": "Claude (manual coding, no API)",
+ "coded_on": "2026-12-08",
+ "themes": {
+  "cast": {
+   "label": "White cast",
+   "pos": "none or settles",
+   "neg": "leaves a cast"
+  },
+  "feel": {
+   "label": "Texture & feel",
+   "pos": "light / blends",
+   "neg": "greasy, heavy, sticky or runny"
+  },
+  "glow": {
+   "label": "Finish: glow vs dull",
+   "pos": "dewy / glow",
+   "neg": "dull, dark or fake glow"
+  },
+  "protect": {
+   "label": "Sun protection / tanning",
+   "pos": "protects",
+   "neg": "weak protection"
+  },
+  "sweat": {
+   "label": "Sweat & water resistance",
+   "pos": "holds up",
+   "neg": "sweats off or makes you sweat"
+  },
+  "eyes": {
+   "label": "Eye stinging",
+   "pos": "no sting",
+   "neg": "stings / burns eyes"
+  },
+  "acne": {
+   "label": "Breakouts & clogged pores",
+   "pos": "no breakouts",
+   "neg": "breakouts"
+  },
+  "irrit": {
+   "label": "Irritation & sensitive skin",
+   "pos": "no irritation",
+   "neg": "irritation"
+  },
+  "skintype": {
+   "label": "Skin-type fit",
+   "pos": "suits my type",
+   "neg": "wrong for my type"
+  },
+  "season": {
+   "label": "Heat & summer use",
+   "pos": "fine in heat",
+   "neg": "not for summer / humidity"
+  },
+  "price": {
+   "label": "Price & quantity",
+   "pos": "good value",
+   "neg": "pricey or too little"
+  },
+  "pill": {
+   "label": "Pilling & layering",
+   "pos": "no pilling",
+   "neg": "pills"
+  },
+  "smell": {
+   "label": "Fragrance / smell",
+   "pos": "no smell",
+   "neg": "smell"
+  },
+  "ingred": {
+   "label": "Ingredients named",
+   "pos": "credits an ingredient",
+   "neg": "ingredient doubt"
+  },
+  "quality": {
+   "label": "Packaging, fill & batch consistency",
+   "pos": "good",
+   "neg": "problem"
+  },
+  "makeup": {
+   "label": "Use with makeup",
+   "pos": "works with makeup",
+   "neg": "fails with makeup"
+  },
+  "brand": {
+   "label": "Bought on brand name / doctor advice",
+   "pos": "recommendation",
+   "neg": "brand let me down"
+  },
+  "repeat": {
+   "label": "Repurchase / long-term use",
+   "pos": "repurchases",
+   "neg": "won't rebuy"
+  },
+  "stain": {
+   "label": "Stains clothing",
+   "pos": "",
+   "neg": "stains"
+  }
+ },
+ "segment_notes": [
+  "Marketplace files: one line = one review, except where a short line is clearly the title or rating of the review below it.",
+  "Minimalist marketplace lines 9-10: the title \"Hyped?\" joined to the review under it.",
+  "Dot & Key marketplace lines 14-17: rating \"3\", date, title \"No white cast\" and the review text joined as one review (line 13 is blank).",
+  "Reddit files: lines separated by blank lines are kept together when they read as one comment (a pros/cons list, or a post title plus its body).",
+  "Cetaphil Reddit lines 2-14 (pros/cons list), 17-21, 24-34 (bullet list), 37-38 (\"Dermac recommended this to my younger cousin\" + its description) and 41-43 (one post about the SPF 50+ Light Gel) are each one entry.",
+  "The Derma Co Reddit lines 7-17 (\"Product is INCONSISTENT!\" post) and 21-24 are each one entry.",
+  "Minimalist Reddit lines 2-4 (three short answers), 7-17 (one list) and 24-25 (post title + body) are each one entry.",
+  "Dot & Key Reddit lines 4-6 (one argument split by a blank line) and 13-29 (pros/cons list) are each one entry.",
+  "Judgement calls you may want to check: Cetaphil Reddit 37-38 vs 39 (kept separate: 39 speaks as \"me\", 37-38 about a cousin), Cetaphil Reddit 41-43 (could be two posts), Dot & Key Reddit 4-6 (could be two comments)."
+ ],
+ "segments": {
+  "cetaphil/marketplace": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "cetaphil/reddit": [
+   [
+    2,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    17,
+    21
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    24,
+    34
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    37,
+    38
+   ],
+   [
+    39,
+    39
+   ],
+   [
+    40,
+    40
+   ],
+   [
+    41,
+    43
+   ]
+  ],
+  "derma_co/marketplace": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "derma_co/reddit": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    17
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    21,
+    24
+   ],
+   [
+    25,
+    25
+   ]
+  ],
+  "minimalist/marketplace": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "minimalist/reddit": [
+   [
+    2,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    17
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    21,
+    21
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    26,
+    26
+   ]
+  ],
+  "dot_and_key/marketplace": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    14,
+    17
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    20,
+    20
+   ]
+  ],
+  "dot_and_key/reddit": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    29
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    31,
+    31
+   ]
+  ],
+  "foxtale/marketplace": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "foxtale/reddit": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ]
+  ]
+ },
+ "codes": {
+  "cetaphil/marketplace": [
+   [
+    [
+     "cast",
+     "+",
+     "little to no white cast"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "No whitecast"
+    ],
+    [
+     "glow",
+     "+",
+     "gives a dewy sheen to the face"
+    ],
+    [
+     "makeup",
+     "+",
+     "I also use it as makeup base sometimes"
+    ],
+    [
+     "feel",
+     "-",
+     "it is a bit greasy"
+    ],
+    [
+     "skintype",
+     "-",
+     "i wouldn't recommend for oily skin"
+    ],
+    [
+     "price",
+     "-",
+     "pricey for the quantity"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "Leaves white cast"
+    ],
+    [
+     "feel",
+     "-",
+     "may feel oily/greessy"
+    ],
+    [
+     "sweat",
+     "+",
+     "it is water resistant"
+    ]
+   ],
+   [
+    [
+     "irrit",
+     "+",
+     "sensitive skin and dry skin it’s really good sunscreen"
+    ],
+    [
+     "skintype",
+     "-",
+     "mine is oily skin"
+    ],
+    [
+     "feel",
+     "-",
+     "more oily greasy outlook"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "+",
+     "it's helped so much in my acne prone skin"
+    ],
+    [
+     "glow",
+     "+",
+     "gives my skin a dewy finish"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "It's gives a white cast"
+    ],
+    [
+     "price",
+     "-",
+     "rather expensive compared to the product size"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "non sticky"
+    ],
+    [
+     "glow",
+     "+",
+     "gives a subtle dewy finish"
+    ],
+    [
+     "acne",
+     "+",
+     "non comediogenic"
+    ],
+    [
+     "smell",
+     "+",
+     "no fragrance"
+    ],
+    [
+     "irrit",
+     "+",
+     "sensitive skin friendly"
+    ],
+    [
+     "sweat",
+     "+",
+     "water resistant to some extent"
+    ],
+    [
+     "cast",
+     "-",
+     "give a very mild white cast"
+    ],
+    [
+     "makeup",
+     "+",
+     "can be applied as a quick makeup"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight, non-greasy"
+    ],
+    [
+     "irrit",
+     "+",
+     "for sensitive skin, this one’s a gem"
+    ],
+    [
+     "acne",
+     "+",
+     "doesn’t clog pores"
+    ],
+    [
+     "sweat",
+     "+",
+     "very water-resistant"
+    ],
+    [
+     "ingred",
+     "+",
+     "enriched with Vitamin E"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "leaves a white cast"
+    ],
+    [
+     "feel",
+     "-",
+     "Very greasy"
+    ],
+    [
+     "irrit",
+     "+",
+     "has not caused any irritation or redness on my skin"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "lovely shiny finish and a subtle brightness"
+    ],
+    [
+     "protect",
+     "+",
+     "noticed a reduction in my tan"
+    ],
+    [
+     "skintype",
+     "+",
+     "works great for both"
+    ],
+    [
+     "repeat",
+     "+",
+     "decided to stick with this sunscreen for the long term"
+    ]
+   ],
+   [
+    [
+     "irrit",
+     "+",
+     "good for sensitive skin"
+    ],
+    [
+     "protect",
+     "+",
+     "protects from uv"
+    ],
+    [
+     "skintype",
+     "-",
+     "I won't recommend this for oily skin"
+    ],
+    [
+     "feel",
+     "-",
+     "makes your skin more oily"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight and gel-based"
+    ],
+    [
+     "irrit",
+     "+",
+     "didn’t irritate my skin at all"
+    ],
+    [
+     "protect",
+     "+",
+     "The SPF 50+ protection feels reliable"
+    ],
+    [
+     "sweat",
+     "+",
+     "doesn’t come off easily with sweat"
+    ],
+    [
+     "price",
+     "-",
+     "slightly expensive for the quantity"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight, and comfortable"
+    ],
+    [
+     "irrit",
+     "+",
+     "It feels gentle"
+    ]
+   ],
+   [
+    [
+     "eyes",
+     "-",
+     "it irritates my eyes"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "it doesn't look white"
+    ],
+    [
+     "skintype",
+     "+",
+     "very good for dry skin"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "-",
+     "my face look dull after applying this"
+    ],
+    [
+     "feel",
+     "-",
+     "make skin look oily"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "provides good protection"
+    ],
+    [
+     "feel",
+     "-",
+     "feels greasy and leaves an oily texture"
+    ],
+    [
+     "skintype",
+     "-",
+     "It might suit dry skin better"
+    ],
+    [
+     "repeat",
+     "-",
+     "I probably won't buy it again"
+    ]
+   ]
+  ],
+  "cetaphil/reddit": [
+   [
+    [
+     "sweat",
+     "+",
+     "Sweat and water resistant"
+    ],
+    [
+     "protect",
+     "+",
+     "have had minimal tanning with this on"
+    ],
+    [
+     "skintype",
+     "-",
+     "it dries the skin"
+    ],
+    [
+     "cast",
+     "-",
+     "leaves a little white cast"
+    ],
+    [
+     "feel",
+     "-",
+     "feels sticky"
+    ],
+    [
+     "eyes",
+     "-",
+     "IT BURNS MY EYE"
+    ],
+    [
+     "repeat",
+     "-",
+     "I wouldn’t pick it again"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "It is extremely oily"
+    ],
+    [
+     "glow",
+     "-",
+     "makes your skin dull"
+    ],
+    [
+     "season",
+     "-",
+     "It’s even worse in summers"
+    ]
+   ],
+   [
+    [
+     "price",
+     "-",
+     "I ordered the spf30 one for almost 1k"
+    ],
+    [
+     "brand",
+     "-",
+     "I thought it would be great, Cetaphil afterall"
+    ],
+    [
+     "eyes",
+     "-",
+     "It stings my eyes"
+    ],
+    [
+     "feel",
+     "-",
+     "The texture was greasy"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "takes a few hours to be fully absorved"
+    ],
+    [
+     "irrit",
+     "+",
+     "even out the redness here and there"
+    ],
+    [
+     "glow",
+     "+",
+     "my skin does look pretty good"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "it gives off a bit of white cast but it naturally settles down"
+    ],
+    [
+     "glow",
+     "+",
+     "make your skin literally glow"
+    ],
+    [
+     "sweat",
+     "+",
+     "very water resistant and stays all day"
+    ],
+    [
+     "price",
+     "-",
+     "its a bit expensive"
+    ],
+    [
+     "irrit",
+     "+",
+     "i have oily sensitive skin"
+    ],
+    [
+     "repeat",
+     "+",
+     "i have been using it for the past 2 years"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "+",
+     "its water resistant so it will be useful for people who swim"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "No white cast."
+    ],
+    [
+     "glow",
+     "+",
+     "Gives dewy finish."
+    ],
+    [
+     "sweat",
+     "+",
+     "Water resistant"
+    ],
+    [
+     "feel",
+     "+",
+     "Blends well."
+    ],
+    [
+     "eyes",
+     "-",
+     "Stings the eyes badly"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "Thick consistency and a tad bit uncomfortable"
+    ],
+    [
+     "cast",
+     "-",
+     "Leaves a whitecast but settles after few mins"
+    ],
+    [
+     "eyes",
+     "-",
+     "Burn eyes"
+    ],
+    [
+     "acne",
+     "+",
+     "won’t clog pores or trigger acne"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "+",
+     "very water resistant for 45mins"
+    ],
+    [
+     "protect",
+     "+",
+     "I tanned a lot less because of it"
+    ]
+   ],
+   [
+    [
+     "brand",
+     "+",
+     "Dermac recommended this to my younger cousin"
+    ],
+    [
+     "feel",
+     "-",
+     "kinda thick in consistency"
+    ],
+    [
+     "cast",
+     "-",
+     "gives slight white cast for first minute or so"
+    ],
+    [
+     "glow",
+     "+",
+     "settles beautifully to give dewy look"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "+",
+     "very sweat and water resistant"
+    ],
+    [
+     "glow",
+     "+",
+     "Skin stays dewy all day"
+    ],
+    [
+     "skintype",
+     "-",
+     "oily skin beauties may not like extra dewiness"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "acne-prone , oily and sensitive skin"
+    ],
+    [
+     "irrit",
+     "+",
+     "this sunscreen has worked wonders for me"
+    ],
+    [
+     "glow",
+     "+",
+     "glowy and dewy look"
+    ],
+    [
+     "cast",
+     "+",
+     "doesn't leave any white cast"
+    ],
+    [
+     "feel",
+     "-",
+     "a little bit heavy and oily on skin"
+    ]
+   ],
+   [
+    [
+     "brand",
+     "-",
+     "It was Cetaphil so I thought it couldnt go that wrong"
+    ],
+    [
+     "price",
+     "-",
+     "It cost me ₹1,014"
+    ],
+    [
+     "cast",
+     "-",
+     "criminal white cast"
+    ],
+    [
+     "pill",
+     "-",
+     "it pills violently like eraser shavings"
+    ]
+   ]
+  ],
+  "derma_co/marketplace": [
+   [
+    [
+     "feel",
+     "+",
+     "lightweight and absorbs quickly"
+    ],
+    [
+     "cast",
+     "+",
+     "doesn’t leave a white cast"
+    ],
+    [
+     "skintype",
+     "+",
+     "good for summer and oily skin"
+    ],
+    [
+     "quality",
+     "-",
+     "my order arrived without an outer box"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight and absorbs quickly"
+    ],
+    [
+     "cast",
+     "+",
+     "leaves no white cast"
+    ],
+    [
+     "skintype",
+     "+",
+     "Perfect for oily and acne-prone skin types"
+    ],
+    [
+     "ingred",
+     "+",
+     "hydrating it feels, thanks to hyaluronic acid"
+    ],
+    [
+     "protect",
+     "-",
+     "it didn’t fully prevent tanning"
+    ],
+    [
+     "acne",
+     "+",
+     "No breakouts or irritation"
+    ]
+   ],
+   [
+    [
+     "quality",
+     "-",
+     "much more diluted and runny compared to the one I purchased earlier"
+    ],
+    [
+     "feel",
+     "-",
+     "very thin consistency"
+    ]
+   ],
+   [
+    [
+     "quality",
+     "-",
+     "the tube appears only partially filled"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight texture"
+    ],
+    [
+     "ingred",
+     "+",
+     "cooling and hydrating effect due to the hyaluronic acid"
+    ],
+    [
+     "cast",
+     "+",
+     "Absolutely no white cast"
+    ],
+    [
+     "glow",
+     "+",
+     "dewy finish"
+    ],
+    [
+     "smell",
+     "+",
+     "fragrance free"
+    ],
+    [
+     "sweat",
+     "-",
+     "makes your skin sweat a little more in humid conditions"
+    ]
+   ],
+   [
+    [
+     "smell",
+     "-",
+     "has a little chemical smell"
+    ],
+    [
+     "feel",
+     "+",
+     "absorbs well"
+    ],
+    [
+     "cast",
+     "+",
+     "doesn't peal or leave a white cast"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight quick absorption"
+    ],
+    [
+     "cast",
+     "+",
+     "no white cast"
+    ],
+    [
+     "sweat",
+     "-",
+     "it feels sweating after applying"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "-",
+     "not glowing sunscreen"
+    ],
+    [
+     "skintype",
+     "+",
+     "good for dry skin"
+    ],
+    [
+     "smell",
+     "+",
+     "fragrance Free"
+    ],
+    [
+     "price",
+     "+",
+     "worth the money"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "-",
+     "gives so oily finish to my combination skin"
+    ],
+    [
+     "glow",
+     "+",
+     "If you like a dewy finish"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "-",
+     "Every time I use this, I get acne"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "very good non oily feel"
+    ],
+    [
+     "price",
+     "-",
+     "the cost is very high range"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "leaves no white cast"
+    ],
+    [
+     "stain",
+     "-",
+     "leave a slight yellow stain on white clothing"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "very lightweight"
+    ],
+    [
+     "cast",
+     "+",
+     "doesn't leave any white cast"
+    ],
+    [
+     "acne",
+     "-",
+     "white bumps on my face"
+    ]
+   ],
+   [
+    [
+     "smell",
+     "+",
+     "No fragrance"
+    ],
+    [
+     "feel",
+     "+",
+     "non greasy"
+    ],
+    [
+     "glow",
+     "-",
+     "my face look little darker"
+    ],
+    [
+     "protect",
+     "-",
+     "didn't protect me that much from sunrays"
+    ],
+    [
+     "price",
+     "-",
+     "the quantity is very small as per prize"
+    ],
+    [
+     "skintype",
+     "+",
+     "oily skin people can go for it"
+    ]
+   ],
+   [
+    [
+     "season",
+     "-",
+     "Definitely not for summer"
+    ],
+    [
+     "skintype",
+     "-",
+     "not for oily skin. Made my skin extremely oily"
+    ],
+    [
+     "acne",
+     "+",
+     "did not cause any breakouts"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "gives really dewy look"
+    ],
+    [
+     "feel",
+     "-",
+     "eventually the skin becomes sticky"
+    ],
+    [
+     "acne",
+     "-",
+     "clogged pores, whiteheads and inflammation"
+    ],
+    [
+     "season",
+     "-",
+     "not to use this in monsoon"
+    ]
+   ]
+  ],
+  "derma_co/reddit": [
+   [
+    [
+     "protect",
+     "+",
+     "works better as a high-protection option for harsh summers"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "-",
+     "it does make my skin look dull"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "-",
+     "If you don't care about the protection, then its a good sunscreen"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "for my combination skin, this works perfectly"
+    ],
+    [
+     "glow",
+     "+",
+     "gives a nice glow"
+    ],
+    [
+     "protect",
+     "+",
+     "came back with 0 tan"
+    ],
+    [
+     "feel",
+     "+",
+     "way better than heavy or greasy formulas"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "-",
+     "combination skin and this sunscreen makes my skin feel oily and dull"
+    ],
+    [
+     "acne",
+     "-",
+     "I also got comodones"
+    ]
+   ],
+   [
+    [
+     "quality",
+     "-",
+     "Product is INCONSISTENT!"
+    ],
+    [
+     "feel",
+     "-",
+     "more oily and heavy on the skin VS the earlier dewy light formula"
+    ],
+    [
+     "smell",
+     "-",
+     "now it has a weird smell"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "feels light, absorbs quickly"
+    ],
+    [
+     "irrit",
+     "+",
+     "my skin does not feel irritated"
+    ],
+    [
+     "price",
+     "+",
+     "affordable, lightweight and reliable for daily use"
+    ]
+   ],
+   [
+    [
+     "makeup",
+     "+",
+     "it blends so well because of its texture"
+    ],
+    [
+     "protect",
+     "-",
+     "u can use something else especially if ur going out in the sun"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "-",
+     "doesn't protect from 100% uva rays"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "Highly recommend for oily skin folks"
+    ],
+    [
+     "protect",
+     "+",
+     "sun protection is pretty solid"
+    ],
+    [
+     "glow",
+     "+",
+     "Gives a good consistent glow"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "popular for its texture"
+    ],
+    [
+     "protect",
+     "-",
+     "it really doesn't help with sun protection"
+    ]
+   ]
+  ],
+  "minimalist/marketplace": [
+   [
+    [
+     "glow",
+     "+",
+     "gives a subtle glow"
+    ],
+    [
+     "sweat",
+     "-",
+     "it is not exactly sweatproof"
+    ],
+    [
+     "season",
+     "-",
+     "obviously best for winter"
+    ],
+    [
+     "skintype",
+     "+",
+     "Best for all skin types"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "thin formulation"
+    ],
+    [
+     "cast",
+     "+",
+     "leaves no white caste"
+    ],
+    [
+     "sweat",
+     "-",
+     "it makes my skin too sweaty"
+    ]
+   ],
+   [
+    [
+     "ingred",
+     "+",
+     "doesn't have those harmful uv filters like Octinoxate or Oxybenzone"
+    ],
+    [
+     "smell",
+     "+",
+     "no fragrance"
+    ],
+    [
+     "price",
+     "-",
+     "I wish they had more quantity sunscreens"
+    ]
+   ],
+   [
+    [
+     "ingred",
+     "+",
+     "has niacinamide and vitamin E"
+    ],
+    [
+     "feel",
+     "-",
+     "feels sticky after application"
+    ]
+   ],
+   [
+    [
+     "ingred",
+     "+",
+     "niacinamide + vitamin b5 which is great for acne"
+    ],
+    [
+     "feel",
+     "+",
+     "It is lightweight"
+    ],
+    [
+     "cast",
+     "+",
+     "doesn't leave a white cast"
+    ],
+    [
+     "smell",
+     "-",
+     "it does have that medicine smell"
+    ],
+    [
+     "price",
+     "+",
+     "affordable n go to product"
+    ],
+    [
+     "repeat",
+     "+",
+     "I've brought like 2 tubes"
+    ]
+   ],
+   [
+    [
+     "price",
+     "+",
+     "the most affordable sumscreen in the market"
+    ],
+    [
+     "ingred",
+     "+",
+     "it has clean ingredients"
+    ],
+    [
+     "sweat",
+     "-",
+     "it isn't very sweat resistant"
+    ],
+    [
+     "pill",
+     "-",
+     "pills when layered"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "it's very heavy"
+    ],
+    [
+     "skintype",
+     "+",
+     "It best for dry skin"
+    ],
+    [
+     "brand",
+     "+",
+     "Even a certified dermatologist said that on yt"
+    ]
+   ],
+   [
+    [
+     "season",
+     "-",
+     "I don't feel it is made for Indian Summers"
+    ],
+    [
+     "sweat",
+     "-",
+     "started sweating as soon as I step in the heat"
+    ],
+    [
+     "irrit",
+     "-",
+     "if i applied it on bare skin without moisturizer, it stung"
+    ],
+    [
+     "eyes",
+     "-",
+     "eyes sting at the end of the day"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "Bit oily for my liking"
+    ],
+    [
+     "cast",
+     "+",
+     "Does not leave a white cast"
+    ],
+    [
+     "skintype",
+     "-",
+     "makes my combination skin oilier"
+    ]
+   ],
+   [
+    [
+     "pill",
+     "-",
+     "while blending it becomes flaky"
+    ],
+    [
+     "cast",
+     "+",
+     "no white cast"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "but oily"
+    ],
+    [
+     "cast",
+     "-",
+     "white cast, peeling"
+    ],
+    [
+     "pill",
+     "-",
+     "cream piling after application"
+    ],
+    [
+     "eyes",
+     "-",
+     "eye sting"
+    ],
+    [
+     "glow",
+     "-",
+     "turns darker skin tone"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "Does leave a white cast"
+    ],
+    [
+     "price",
+     "+",
+     "The size however is okay according to the price paid"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "best for dry skin people"
+    ],
+    [
+     "season",
+     "-",
+     "for summer It will be heavy on skin"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "as soon as I sweat...it comes off very easily"
+    ],
+    [
+     "season",
+     "-",
+     "it's definitely not for Summers"
+    ],
+    [
+     "glow",
+     "+",
+     "kind of gives the dewy look"
+    ]
+   ],
+   [
+    [
+     "ingred",
+     "+",
+     "OMC free sunscreen"
+    ],
+    [
+     "feel",
+     "-",
+     "This is too greasy even gor my very dry skin"
+    ],
+    [
+     "pill",
+     "-",
+     "I noticed pilling for this product"
+    ]
+   ]
+  ],
+  "minimalist/reddit": [
+   [
+    [
+     "eyes",
+     "+",
+     "No doesn’t sting eyes"
+    ],
+    [
+     "price",
+     "-",
+     "it’s get over very quick"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "It works, has stood the test of hot sunny days"
+    ],
+    [
+     "feel",
+     "-",
+     "a bit greasy on reapplication"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "it’s hard to blend it"
+    ],
+    [
+     "cast",
+     "-",
+     "leaves a slight bit of whitest"
+    ]
+   ],
+   [
+    [
+     "pill",
+     "-",
+     "very bad pilling"
+    ],
+    [
+     "feel",
+     "-",
+     "the blending is not effortless"
+    ],
+    [
+     "cast",
+     "-",
+     "Does leave a white cast"
+    ],
+    [
+     "repeat",
+     "-",
+     "regret it now"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "it doesn't leave any white cast"
+    ],
+    [
+     "repeat",
+     "+",
+     "I am using it from over 7 months now"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "the sunscreen makes my face so so so sweaty"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "it made my face too sweaty"
+    ],
+    [
+     "season",
+     "-",
+     "During the summer"
+    ],
+    [
+     "protect",
+     "+",
+     "it protects my skin well"
+    ],
+    [
+     "acne",
+     "+",
+     "It doesn't cause breakouts for me"
+    ],
+    [
+     "glow",
+     "+",
+     "leaves my face mildly dewy"
+    ],
+    [
+     "feel",
+     "+",
+     "It's not sticky at all"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "-",
+     "Gave me acne"
+    ],
+    [
+     "sweat",
+     "-",
+     "makes me sweat the moment I step out in sunlight"
+    ],
+    [
+     "feel",
+     "-",
+     "looks oily"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "it's not sweat proof"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "-",
+     "it gave me so many pimples and clogged pores"
+    ],
+    [
+     "irrit",
+     "-",
+     "it stings so much"
+    ],
+    [
+     "skintype",
+     "-",
+     "Donttt use this sunscreen if you have oily skin"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "-",
+     "I'm getting acne on places I have never had"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "My face starts to sweat profusely"
+    ],
+    [
+     "pill",
+     "-",
+     "the pilling after applying this sunscreen is just unbearable"
+    ]
+   ]
+  ],
+  "dot_and_key/marketplace": [
+   [
+    [
+     "glow",
+     "+",
+     "very dewy finish"
+    ],
+    [
+     "feel",
+     "+",
+     "light weight, smooth finish , quick absorption"
+    ],
+    [
+     "skintype",
+     "+",
+     "best for normal to combination skin types"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "It is a little greasy"
+    ],
+    [
+     "skintype",
+     "+",
+     "So good for oily skin"
+    ],
+    [
+     "cast",
+     "-",
+     "Has a little white cast but that goes away"
+    ],
+    [
+     "acne",
+     "+",
+     "I really liked it even though I have extremely acne prone skin"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "leaves no white cast"
+    ],
+    [
+     "smell",
+     "+",
+     "almost no fragrance"
+    ],
+    [
+     "quality",
+     "+",
+     "The packaging is good"
+    ],
+    [
+     "feel",
+     "+",
+     "blends easily"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "it's light weight it is also easy to blend"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "The lightest sunscreen I have ever used"
+    ],
+    [
+     "glow",
+     "+",
+     "it gives a dewy finish"
+    ],
+    [
+     "ingred",
+     "+",
+     "vitamin C and E which brightens your skin"
+    ],
+    [
+     "smell",
+     "+",
+     "fragrance free"
+    ],
+    [
+     "acne",
+     "+",
+     "non comedogenic"
+    ],
+    [
+     "sweat",
+     "-",
+     "it's not water and sweat resistance"
+    ],
+    [
+     "skintype",
+     "+",
+     "I have oily acne prone skin! My skin just love this"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "gives a dewy finish"
+    ],
+    [
+     "feel",
+     "-",
+     "the texture is way too watery"
+    ],
+    [
+     "quality",
+     "-",
+     "tends to leak"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "my face became so oily mid day"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "-",
+     "it didn’t suit my skin type"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "No white cast"
+    ],
+    [
+     "feel",
+     "+",
+     "Evenly blend in your skin easily"
+    ],
+    [
+     "skintype",
+     "+",
+     "Good for oily skin"
+    ],
+    [
+     "glow",
+     "+",
+     "Light glowing texture"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "nice glow to the face"
+    ],
+    [
+     "ingred",
+     "+",
+     "Vitamin C actives which helped my acne reduce"
+    ],
+    [
+     "acne",
+     "+",
+     "helped my acne reduce"
+    ],
+    [
+     "feel",
+     "-",
+     "its liquid consistency"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "easy to blend"
+    ],
+    [
+     "price",
+     "-",
+     "the quantity is not justified for the size and price"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "absolutely no white cast"
+    ],
+    [
+     "feel",
+     "+",
+     "absorbs really quickly"
+    ],
+    [
+     "glow",
+     "-",
+     "glow does not last long"
+    ]
+   ],
+   [
+    [
+     "season",
+     "-",
+     "Not for those who lives in hot region"
+    ],
+    [
+     "sweat",
+     "-",
+     "not for them who sweat a lot"
+    ]
+   ],
+   [
+    [
+     "pill",
+     "-",
+     "it pills under make-up"
+    ],
+    [
+     "makeup",
+     "-",
+     "Even minimal make-up application over it can lead to pilling"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "leaves my skin feeling sticky and oily"
+    ]
+   ]
+  ],
+  "dot_and_key/reddit": [
+   [
+    [
+     "protect",
+     "-",
+     "not so great in terms of skin benefits and protection"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "just have watery texture that make people buy it"
+    ],
+    [
+     "protect",
+     "-",
+     "it doesnt have protection like at all"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "-",
+     "it outright doesn't work"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "its so light weight"
+    ],
+    [
+     "glow",
+     "+",
+     "gives glow on my face"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "-",
+     "made my skin haggard and dull"
+    ],
+    [
+     "protect",
+     "-",
+     "ended up very tanned on my face"
+    ],
+    [
+     "sweat",
+     "-",
+     "I used it for swimming"
+    ]
+   ],
+   [
+    [
+     "repeat",
+     "+",
+     "I’ve purchased it well over 3 times"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "too runny"
+    ],
+    [
+     "smell",
+     "-",
+     "it had a weird smell"
+    ],
+    [
+     "glow",
+     "-",
+     "just looked oily on me"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "it suited my skin"
+    ],
+    [
+     "feel",
+     "+",
+     "lightweight and quickly gets absorbed"
+    ],
+    [
+     "smell",
+     "+",
+     "fragrance-free"
+    ]
+   ],
+   [
+    [
+     "skintype",
+     "+",
+     "If you have an oily skin,go for the Dot & Key one"
+    ],
+    [
+     "feel",
+     "+",
+     "easier to blend in"
+    ]
+   ],
+   [
+    [
+     "ingred",
+     "+",
+     "It has 6 new gen uv filters"
+    ],
+    [
+     "cast",
+     "+",
+     "leaves no white cast"
+    ],
+    [
+     "feel",
+     "+",
+     "light-weight"
+    ],
+    [
+     "pill",
+     "+",
+     "Had no issues of peeling on face"
+    ],
+    [
+     "sweat",
+     "-",
+     "It's not sweat resistant"
+    ],
+    [
+     "protect",
+     "-",
+     "No protection from blue light rays"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "-",
+     "Doesn’t give enough sun protection"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "great consistency"
+    ],
+    [
+     "protect",
+     "-",
+     "it is not photostable and hence doesn’t provide adequate protection"
+    ]
+   ]
+  ],
+  "foxtale/marketplace": [
+   [
+    [
+     "feel",
+     "+",
+     "nice and lightweight"
+    ],
+    [
+     "cast",
+     "+",
+     "leaves no white cast"
+    ],
+    [
+     "glow",
+     "+",
+     "gives a beautiful dewy finish"
+    ]
+   ],
+   [
+    [
+     "quality",
+     "+",
+     "The product quality is amazing"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "The protection is decent"
+    ],
+    [
+     "skintype",
+     "-",
+     "not for oily skin"
+    ],
+    [
+     "glow",
+     "+",
+     "dry skin people can have a dewy finish"
+    ],
+    [
+     "acne",
+     "-",
+     "It is comedogenic but to some extent"
+    ],
+    [
+     "feel",
+     "-",
+     "feels a bit heavy"
+    ],
+    [
+     "repeat",
+     "+",
+     "this is my second tube"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "light weight, non-greasy"
+    ],
+    [
+     "glow",
+     "+",
+     "leaves your skin soft and dewy"
+    ],
+    [
+     "cast",
+     "+",
+     "no white cast after use"
+    ],
+    [
+     "ingred",
+     "-",
+     "I have used better products with better ingredients at the same price"
+    ]
+   ],
+   [
+    [
+     "smell",
+     "-",
+     "a really strong fragrance"
+    ],
+    [
+     "acne",
+     "-",
+     "This product made me breakout a lot"
+    ],
+    [
+     "irrit",
+     "-",
+     "Beware if you have sensitive skin"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "sun-kissed look"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight, blends easily"
+    ],
+    [
+     "glow",
+     "+",
+     "provides a glow"
+    ],
+    [
+     "cast",
+     "+",
+     "without any whitecast"
+    ],
+    [
+     "sweat",
+     "-",
+     "it washes out during extreme sweat"
+    ]
+   ],
+   [
+    [
+     "irrit",
+     "+",
+     "soothing"
+    ],
+    [
+     "cast",
+     "+",
+     "no white cast"
+    ],
+    [
+     "eyes",
+     "-",
+     "make eyes watery"
+    ],
+    [
+     "smell",
+     "-",
+     "strong fragrance"
+    ]
+   ],
+   [
+    [
+     "price",
+     "+",
+     "really affordable"
+    ],
+    [
+     "feel",
+     "+",
+     "blends easily"
+    ],
+    [
+     "cast",
+     "+",
+     "0 white cast"
+    ],
+    [
+     "skintype",
+     "+",
+     "good product for oily skin as well as dry"
+    ],
+    [
+     "repeat",
+     "+",
+     "Might buy again"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "very glowy and dewy skin"
+    ],
+    [
+     "protect",
+     "+",
+     "Great protection"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "Takes a little more time to blend"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "+",
+     "lightweight, glowy and non sticky"
+    ],
+    [
+     "acne",
+     "-",
+     "it causes a lot of comedones"
+    ]
+   ],
+   [
+    [
+     "glow",
+     "+",
+     "nice, natural glow"
+    ],
+    [
+     "feel",
+     "+",
+     "feels lightweight"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "It provides excellent protection"
+    ],
+    [
+     "feel",
+     "+",
+     "It feels weightless on the skin"
+    ],
+    [
+     "skintype",
+     "+",
+     "If you have dry to normal skin, this is a good choice"
+    ],
+    [
+     "season",
+     "-",
+     "a bit greasy during the summer months"
+    ]
+   ],
+   [
+    [
+     "irrit",
+     "-",
+     "caused tingling and burning upon application"
+    ],
+    [
+     "cast",
+     "-",
+     "left a blueish-white cast"
+    ],
+    [
+     "glow",
+     "-",
+     "Did not deliver the promised glow"
+    ]
+   ]
+  ],
+  "foxtale/reddit": [
+   [
+    [
+     "skintype",
+     "+",
+     "I too have dry to normal skin and I use this. I loved this."
+    ],
+    [
+     "glow",
+     "+",
+     "it looks glowy"
+    ],
+    [
+     "cast",
+     "+",
+     "It doesn't leave white cast"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "I did not notice any tanning"
+    ]
+   ],
+   [
+    [
+     "sweat",
+     "-",
+     "when ever I sweat or it comes in contact with water"
+    ],
+    [
+     "cast",
+     "-",
+     "it leaves white caste all around my face"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "-",
+     "Forget about protecting you from harsh sun"
+    ],
+    [
+     "feel",
+     "+",
+     "The only good thing is the texture"
+    ],
+    [
+     "smell",
+     "-",
+     "It's got a lot of fragrance"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "+",
+     "does not give white cast"
+    ],
+    [
+     "sweat",
+     "-",
+     "it has no water resistant"
+    ],
+    [
+     "pill",
+     "-",
+     "start pilling and melting on face as soon as you sweat"
+    ],
+    [
+     "price",
+     "+",
+     "one of the cheapest sunscreen"
+    ],
+    [
+     "glow",
+     "+",
+     "slight dewy shine"
+    ],
+    [
+     "skintype",
+     "-",
+     "if you are oily, this may not look good"
+    ],
+    [
+     "feel",
+     "+",
+     "very lightweight"
+    ]
+   ],
+   [
+    [
+     "acne",
+     "-",
+     "Gave me acne"
+    ]
+   ],
+   [
+    [
+     "repeat",
+     "+",
+     "Love it and repurchase it often"
+    ],
+    [
+     "skintype",
+     "+",
+     "I have dry skin so it suits me quite well"
+    ],
+    [
+     "cast",
+     "-",
+     "The whitecast takes a couple of minutes to settle"
+    ],
+    [
+     "protect",
+     "+",
+     "it protected me as well as any good sunscreen would"
+    ]
+   ],
+   [
+    [
+     "repeat",
+     "+",
+     "I have been using this for 6 months now"
+    ],
+    [
+     "acne",
+     "+",
+     "this sunscreen doesn't give me breakouts"
+    ],
+    [
+     "glow",
+     "+",
+     "I really love the glow"
+    ],
+    [
+     "skintype",
+     "+",
+     "I have oily acne prone skin"
+    ]
+   ],
+   [
+    [
+     "smell",
+     "-",
+     "a very strong and pungent smell"
+    ],
+    [
+     "feel",
+     "+",
+     "Light blendable texture"
+    ],
+    [
+     "cast",
+     "-",
+     "gives a tad bit white cast"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "I get oily after application"
+    ],
+    [
+     "cast",
+     "+",
+     "No white cast"
+    ],
+    [
+     "protect",
+     "-",
+     "I dont see any changes in my complexion, as it says it prevents tanning"
+    ]
+   ],
+   [
+    [
+     "protect",
+     "+",
+     "Yes it helps with tanning"
+    ]
+   ],
+   [
+    [
+     "cast",
+     "-",
+     "this sunscreen leaves white cast on me"
+    ],
+    [
+     "feel",
+     "-",
+     "it felt heavy on both of our skin"
+    ],
+    [
+     "sweat",
+     "-",
+     "this sunscreen sweats white"
+    ]
+   ],
+   [
+    [
+     "feel",
+     "-",
+     "I looked like an absolute greaseball"
+    ]
+   ]
+  ]
+ },
+ "claims": {
+  "Cetaphil": [
+   {
+    "entries": {
+     "CET-R10": "+"
+    },
+    "note": "Only one entry mentions a doctor: a cousin's dermatologist recommended it. Not enough to confirm a #1 ranking either way."
+   },
+   {
+    "entries": {},
+    "note": "No entry mentions doctors, dermatologists or Cetaphil's 70+ years. Two Reddit buyers (CET-R03, CET-R13) say they bought because it was Cetaphil, and both were disappointed: brand trust drove the purchase, but it isn't evidence about doctors' trust."
+   },
+   {
+    "themes": [
+     "irrit",
+     "eyes"
+    ],
+    "note": "Cetaphil's own list of the 5 signs includes \"burning or stinging\", so eye stinging counts against it. Skin tolerance on sensitive skin is well supported; every contradiction is about stinging eyes."
+   },
+   {
+    "entries": {},
+    "note": "No entry mentions the skin barrier. The nearest proxy is moisture (CET-R05 says it replaces moisturiser; CET-R01 says it dries the skin), but that is too indirect to count."
+   },
+   {
+    "entries": {},
+    "note": "Heritage and reach: customers don't talk about it."
+   }
+  ],
+  "The Derma Co": [
+   {
+    "entries": {},
+    "note": "No entry mentions dermatologists. Customers talk about the sunscreen's texture and protection, not who designed it."
+   },
+   {
+    "themes": [
+     "acne",
+     "irrit"
+    ],
+    "note": "Checked on the testable half, \"safe for daily use\": entries reporting breakouts or bumps against those reporting none. Nobody mentions dermatologists."
+   },
+   {
+    "themes": [
+     "skintype"
+    ],
+    "note": "Oily and combination skin users are split; it is more often praised for oily skin than criticised."
+   },
+   {
+    "themes": [
+     "protect"
+    ],
+    "note": "Customers can't measure SPF, and tanning or needing to reapply is only a rough proxy. A valid in-vivo test can coexist with users applying too little. Still, more users doubt the protection than vouch for it."
+   },
+   {
+    "themes": [
+     "ingred"
+    ],
+    "note": "Narrow confirmation: two users credit the sunscreen's hyaluronic acid for hydration. No reviews of the niacinamide serum quoted on the site are in the sample."
+   }
+  ],
+  "Minimalist": [
+   {
+    "themes": [
+     "ingred"
+    ],
+    "note": "Customers repeat the ingredient story (what is in it, and which filters it leaves out). None checks the stated concentrations. Only marketplace reviewers mention ingredients."
+   },
+   {
+    "entries": {
+     "MIN-M07": "+"
+    },
+    "note": "Only one entry mentions a dermatologist (a YouTube dermatologist calling it best for dry skin). Not enough either way."
+   },
+   {
+    "entries": {},
+    "note": "In-house labs: customers don't talk about it."
+   },
+   {
+    "themes": [
+     "price"
+    ],
+    "note": "Supported on price. The two dissenting entries are about small or quickly finished tubes, not about cost."
+   },
+   {
+    "entries": {},
+    "note": "Customer base size: customers don't talk about it."
+   }
+  ],
+  "Dot & Key": [
+   {
+    "themes": [
+     "protect"
+    ],
+    "exclude": [
+     "DNK-R10"
+    ],
+    "note": "For a sunscreen, the main result is protection. Not a single marketplace entry vouches for it, and half the Reddit entries say it doesn't protect. (DNK-R10's blue-light complaint is left out because no such claim is made.)"
+   },
+   {
+    "themes": [
+     "protect"
+    ],
+    "exclude": [
+     "DNK-R10"
+    ],
+    "note": "Checked on \"efficacy\", using the same entries as claim 1, so the two verdicts aren't independent. Nobody mentions the \"clean\" half."
+   },
+   {
+    "entries": {},
+    "note": "R&D scientists: customers don't talk about it."
+   },
+   {
+    "entries": {
+     "DNK-R05": "-"
+    },
+    "note": "Only one entry is about the Sports/Swim sunscreen this claim names: the user swam in it and ended up very tanned. Other \"not sweat resistant\" complaints are about Dot & Key sunscreens that don't make that claim, so they don't count. One entry is below the threshold."
+   },
+   {
+    "entries": {},
+    "note": "Cruelty-free and plant actives: customers don't talk about it."
+   }
+  ],
+  "Foxtale": [
+   {
+    "entries": {},
+    "note": "This is a claim about the moisturiser. The sample is sunscreen reviews only, so it can't be tested."
+   },
+   {
+    "entries": {
+     "FOX-M04": "-"
+    },
+    "note": "Brand philosophy that customers don't discuss. One reviewer says they have \"used better products with better ingredients at the same price\"."
+   },
+   {
+    "entries": {},
+    "note": "Out of scope: the homepage attaches this to the Oil & Acne Control Face Wash, which none of these reviews cover. (For the record, 4 sunscreen entries report breakouts and 1 reports none.)"
+   },
+   {
+    "entries": {},
+    "note": "Out of scope: the homepage attaches this to the 12% Niacinamide Clarifying Serum, which none of these reviews cover."
+   },
+   {
+    "entries": {},
+    "note": "Formulation philosophy: customers don't discuss it."
+   }
+  ]
+ },
+ "claims_sunscreen": {
+  "Cetaphil": [
+   {
+    "themes": [
+     "irrit",
+     "eyes"
+    ],
+    "note": "Skin tolerance on sensitive skin is well supported. Every contradiction is stinging or burning eyes, which counts against 'gentle'."
+   },
+   {
+    "themes": [
+     "protect"
+    ],
+    "note": "Customers can't measure SPF or infrared protection; tanning is a rough proxy. No entry reports weak protection."
+   },
+   {
+    "themes": [
+     "sweat"
+    ],
+    "note": "The clearest match between page and customers: no entry disputes it, and Reddit swimmers vouch for it."
+   },
+   {
+    "entries": {
+     "CET-R05": "+",
+     "CET-R01": "-"
+    },
+    "note": "Fragile. Only two entries talk about moisture: one says it replaces moisturiser, one says it dries the skin. A 1–1 tie counts as Contradicted under the rule. If praise from dry-skin users (CET-M04, CET-M15, CET-R11) were read as hydration evidence, it would be Confirmed."
+   },
+   {
+    "themes": [
+     "acne",
+     "smell"
+    ],
+    "note": "Four entries say it doesn't clog pores or trigger acne (one also notes no fragrance); none report breakouts."
+   }
+  ],
+  "The Derma Co": [
+   {
+    "themes": [
+     "protect"
+    ],
+    "note": "Customers can't measure SPF; tanning and needing to reapply are rough proxies, and a valid in-vivo test can coexist with users applying too little. Still, more users doubt the protection than vouch for it. The page's own consumer test reports 70% saying protection was adequate."
+   },
+   {
+    "entries": {},
+    "note": "Users can't observe photostability. Complaints about reapplying every 2–3 hours (TDC-M02, TDC-R09) match the page's own instruction to reapply, so they don't count against it."
+   },
+   {
+    "entries": {
+     "TDC-M02": "+",
+     "TDC-M05": "+",
+     "TDC-M12": "+"
+    },
+    "covers": [
+     "ingred"
+    ],
+    "note": "Three marketplace entries call it hydrating, two crediting the hyaluronic acid; none say it dries the skin."
+   },
+   {
+    "themes": [
+     "feel",
+     "cast"
+    ],
+    "note": "Texture and no white cast are its strongest review themes. The dissent is about a thinner or heavier batch (TDC-M03, TDC-R06) or stickiness in monsoon."
+   },
+   {
+    "themes": [
+     "acne",
+     "irrit"
+    ],
+    "note": "'Non-irritant' and 'absolutely safe' checked against breakouts and irritation: bumps, whiteheads and comedones outnumber reports of no reaction."
+   }
+  ],
+  "Minimalist": [
+   {
+    "themes": [
+     "protect"
+    ],
+    "note": "Thin: two Reddit entries say it protects and none say it doesn't. (TDC-R11, a Derma Co reviewer, also says Minimalist 'gave better protection', but entries count only for their own brand.)"
+   },
+   {
+    "themes": [
+     "feel"
+    ],
+    "note": "The page sells a light, 'moisturiser-meets-sunscreen' feel; most customers describe it as greasy, heavy, sticky or hard to blend."
+   },
+   {
+    "themes": [
+     "cast"
+    ],
+    "note": "A narrow majority (5–4). Marketplace reviewers mostly agree; Reddit leans the other way."
+   },
+   {
+    "themes": [
+     "acne"
+    ],
+    "note": "All four entries are on Reddit, and three report acne or clogged pores."
+   },
+   {
+    "entries": {
+     "MIN-M01": "+",
+     "MIN-M07": "-",
+     "MIN-M09": "-",
+     "MIN-M13": "-",
+     "MIN-M15": "-",
+     "MIN-R10": "-"
+    },
+    "covers": [
+     "skintype"
+    ],
+    "note": "Counts entries that say who it is, or isn't, for. Five say it is too heavy or oily for oily or combination skin, or only works for dry skin or in winter; one says 'Best for all skin types'. MIN-R04 ('drying in winters, oily for summers') also leans against it but names no skin type."
+   }
+  ],
+  "Dot & Key": [
+   {
+    "themes": [
+     "protect"
+    ],
+    "exclude": [
+     "DNK-R10"
+    ],
+    "note": "Not one marketplace entry vouches for protection; six Reddit entries say it doesn't protect. Most Reddit comments don't name the variant, and DNK-R05 is about the KeyLime sports sunscreen. (DNK-R10's blue-light point is left out: no such claim is made.)"
+   },
+   {
+    "themes": [
+     "glow"
+    ],
+    "note": "The glow is confirmed. No entry mentions dark spots fading."
+   },
+   {
+    "themes": [
+     "feel",
+     "cast"
+    ],
+    "note": "The texture is what customers praise most. The dissent is 'too watery/runny' or oily by midday."
+   },
+   {
+    "themes": [
+     "protect"
+    ],
+    "exclude": [
+     "DNK-R10"
+    ],
+    "note": "Checked against the same entries as claim 1, so the two verdicts aren't independent. The page's '97%' comes from 36 people rating themselves."
+   },
+   {
+    "themes": [
+     "acne"
+    ],
+    "note": "Small but one-sided: three marketplace entries, all positive."
+   }
+  ],
+  "Foxtale": [
+   {
+    "themes": [
+     "glow"
+    ],
+    "note": "The strongest Say-Do match in the sample: 10 of 11 entries that mention the finish call it glowy or dewy."
+   },
+   {
+    "themes": [
+     "protect"
+    ],
+    "note": "Most say it protects, but the claim is absolute ('0% Tan'). Even a supportive entry says 'I have tanned a bit' (FOX-M03), and FOX-R10 is about the matte variant."
+   },
+   {
+    "themes": [
+     "feel",
+     "cast"
+    ],
+    "note": "Only a narrow majority (11–9), carried by the marketplace (8–3). Reddit leans against (3–6): white cast that settles slowly or 'sweats white', heaviness and greasiness."
+   },
+   {
+    "themes": [
+     "sweat"
+    ],
+    "note": "Every entry that mentions sweat says it washes off, pills or 'sweats white'. The page supports this claim only with photostability data, which doesn't test sweat."
+   },
+   {
+    "entries": {
+     "FOX-M09": "+",
+     "FOX-R08": "+",
+     "FOX-M03": "-",
+     "FOX-M05": "-",
+     "FOX-M12": "-",
+     "FOX-R06": "-",
+     "FOX-R05": "-",
+     "FOX-R10": "-"
+    },
+    "covers": [
+     "acne",
+     "skintype"
+    ],
+    "note": "Counts entries about oily skin, shine or breakouts. Two oily/acne-prone users are happy; six report breakouts, comedones or an oily look. FOX-R10 is about the matte variant."
+   }
+  ]
+ },
+ "other_variant": {
+  "CET-R03": "about the SPF 30 version",
+  "TDC-R02": "partly about the tinted version",
+  "MIN-M08": "partly about the light fluid sunscreen",
+  "DNK-R05": "about the KeyLime sports sunscreen",
+  "DNK-R08": "about the Cica sunscreen",
+  "FOX-R10": "about the matte sunscreen",
+  "FOX-M02": "about the order in general, not a specific product"
+ },
+ "variant_note": "Entries about another sunscreen from the same brand are kept and marked †. Most Dot & Key Reddit comments don't name the variant, so they can't be confirmed as the Vitamin C + E sunscreen either."
+}
